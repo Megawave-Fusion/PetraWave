@@ -1,0 +1,10 @@
+{
+  "case": "TEST1",
+  "source": "test1_aug19314_native_hermite_core_stock_factored_tangent_n1272_ann102_fixedvac528_nt128_vac32_dyadicfirst24_exterior_schur_20261204_v1",
+  "port_W": 138435.0128064836,
+  "reactive_var": 2574343.33845656,
+  "input_A": 1000,
+  "raw_to_V_per_m": 240818.34738658034,
+  "production_rows": 6.546163508790683e-13,
+  "production_closure": 7.275513551745122e-06
+}

@@ -1,0 +1,9 @@
+{
+  "case": "HD28_N8",
+  "source": "p1238_HD28_N8_native223_outer24_q6_full_disk_v1",
+  "port_W": 0.24017632921696347,
+  "reactive_var": 5.126358216802168,
+  "input_A": 1,
+  "production_rows": 2.160147263812743e-14,
+  "production_closure": 2.2741076383114844e-11
+}

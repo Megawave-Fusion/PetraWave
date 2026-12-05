@@ -1,0 +1,6 @@
+# Environment used for physical assembly, solution and visualization (Linux x86_64/Python 3.12)
+numpy==2.5.4
+scipy==1.18.1
+mfem==4.8.0.1
+matplotlib==3.11.2
+

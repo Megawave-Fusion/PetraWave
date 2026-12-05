@@ -1,0 +1,13 @@
+{
+  "production_drive": "test1_aug19314_native_hermite_core_stock_factored_tangent_n1272_ann102_fixedvac528_nt128_vac32_dyadicfirst24_exterior_schur_20261204_v1",
+  "drive_sha256": "4bb7d9a4899ed45c1ef413c4f030f13155b0581dcd07cca1b96c8a6a7e615207",
+  "production_manifest_sha256": "b7b7a20686db4140f34df499a6f574951093d3de16ca07d0043e2239b9aff233",
+  "inputs": {
+    "annulus.json": "e5aa46984239887d9f2ec141ded8577e52a9361362a9741b9ff8170067f2b316",
+    "equigs_19314": "a144a44a06663cc3dbc69c2902f2b817941cdf81b00841515ba0afb07662de55",
+    "g019314.T06500": "ae226aec0454c8e6a8d54929de8bb0bf11d5881f648a93ce0532a777947dcb35",
+    "observation_grid.npz": "9a6df608174d736e3e944bbf09cab0dd42d2b3625b75fa6bb08d7db3b9b1f206",
+    "profnt_19314a": "78352a04e770da4fdbff62c1c0d26cee98c9dab40526519980c8240eaf54abe1",
+    "torica.inp": "91a206bda339df4d2d677174ccc6626a94fd660f1150388dddeae7dce6795f78"
+  }
+}

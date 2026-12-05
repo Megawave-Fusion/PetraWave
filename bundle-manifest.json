@@ -1,0 +1,392 @@
+{
+  "zip_name": "PetraM_2p5D_三算例独立复现包.zip",
+  "bytes": 20653501955,
+  "sha256": "f366fdf2efb928dced310affe0ab1344617004924a965826d020d5542aaf9ced",
+  "parts": [
+    {
+      "name": "PetraM-2p5D.zip.part001",
+      "bytes": 268435456,
+      "sha256": "16811b0c25e396116f982fbd1a5ac07a5d97b086478fc57ff2674a7a49943963"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part002",
+      "bytes": 268435456,
+      "sha256": "0e4ab011f458e0059605563d6986d4b50f4e5267a234499395b628acbaf871af"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part003",
+      "bytes": 268435456,
+      "sha256": "6432925e489309e6ba3b4e1afa20ca4ab509227172cdb0888cde20f622f342c1"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part004",
+      "bytes": 268435456,
+      "sha256": "05cfb85594bbaf457cb92cd63b432a62c7bdc1f9614c3f1a1b82412971e16602"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part005",
+      "bytes": 268435456,
+      "sha256": "8d7b122ca4ac77bb3ba440ba2e20ad6d6e962616c5e091b0df9c35255480223d"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part006",
+      "bytes": 268435456,
+      "sha256": "7607719965a3ff1394c6a91ee85d1ae9213b6ee310049d4ed83056c6d8bdb516"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part007",
+      "bytes": 268435456,
+      "sha256": "010f9c0cafa5c800088af9b32270570326a7ca9da857e062b3bd4d728b9aa5de"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part008",
+      "bytes": 268435456,
+      "sha256": "92321fc9fd4a716131afa349209dced143ab3f88f4eb0e07d47429b8666fe53a"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part009",
+      "bytes": 268435456,
+      "sha256": "656a41cb1f365a4893e21a6d45b424efeb7e6d1c3fb14405adb6757d678e0f2e"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part010",
+      "bytes": 268435456,
+      "sha256": "7449ff6b904b43ba3d4e3c6dcef3dcb821d6aecf6ca670ffb716f95283faa29b"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part011",
+      "bytes": 268435456,
+      "sha256": "c6209a3786f51d2b4916ad9305892b40f6350f558bee9ec4b2c741212fb4add0"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part012",
+      "bytes": 268435456,
+      "sha256": "f5a327aa185bbcd8bcddfa7d4ca83c8e8aec7e04d09a4c66c6684b0672bf433d"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part013",
+      "bytes": 268435456,
+      "sha256": "656e3928bcba484dd05262abef53c5e7c4d199a0de7452fb1f34810731d30948"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part014",
+      "bytes": 268435456,
+      "sha256": "0dd5ec81fa20c4f6d9f366e82212641a30a147d9f07fc9218c4ad85edc449d42"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part015",
+      "bytes": 268435456,
+      "sha256": "4c6cd51973965b664a02851426652ec05ac869175bcb80028b8b279c8e2aa44f"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part016",
+      "bytes": 268435456,
+      "sha256": "086ad78c8f1254aa63ee89de79c8e68a0c096e80cd9b9515caad0a2f351c7cae"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part017",
+      "bytes": 268435456,
+      "sha256": "d5c6580647ed8b54471c9924fd62473607cfacf3e5939aa3269cf02dbe146df0"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part018",
+      "bytes": 268435456,
+      "sha256": "08c8c91486ee1bd27a989ac60a335ee10a0020803fd0ffbcf4e4c9f328be8071"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part019",
+      "bytes": 268435456,
+      "sha256": "c85ba7002ea51045c0c9ba4d207583387e42acbda94fa08dda1bf186e44b3441"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part020",
+      "bytes": 268435456,
+      "sha256": "8f38554ae1a5fc8642e88d94bfe558949c13e3142fa136de790122cf44ab57cb"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part021",
+      "bytes": 268435456,
+      "sha256": "c8f15bdb7c73e6ab76590cb34a2091eb18062307c40c5d3e6b7721206525986b"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part022",
+      "bytes": 268435456,
+      "sha256": "ea6c32c3c5325f4bbf8f79411ce722ea39d422e84277b7be863bebb4585ca479"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part023",
+      "bytes": 268435456,
+      "sha256": "c7d9078f8fb1dea495647b1c0534fa1035d0d955b374970d7d38ae91bc1f7c9d"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part024",
+      "bytes": 268435456,
+      "sha256": "a32e818f6fb4347d27f4241c7ef4a6fb642842d6dc068a4c672880f5ee8e66cf"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part025",
+      "bytes": 268435456,
+      "sha256": "aad62dc1e8f75f0cbc4dbdfc123b9f5ee772829648a6a61705b9da11048d6dd5"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part026",
+      "bytes": 268435456,
+      "sha256": "e43f8c08f0c40a33898091c153083037c952e5cc7f4cc545677a1ad476ee7786"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part027",
+      "bytes": 268435456,
+      "sha256": "4c6bd7eabbf149cf7d9a9f30e5b39b442d59600435a1ba54221d12fa07a0ff16"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part028",
+      "bytes": 268435456,
+      "sha256": "7f1eb6fec23159c39ae97673c8a92e7329e0472517b166c210a634e8cc6e7cd8"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part029",
+      "bytes": 268435456,
+      "sha256": "23d1f16cbe80fd7bfc4a16f844962c5934d51f39af7b4078d92de092b79a5472"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part030",
+      "bytes": 268435456,
+      "sha256": "d76bdf1339978d0489b7a90e0560592751991d8312474d6ca7df0c96b6c9c437"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part031",
+      "bytes": 268435456,
+      "sha256": "1f67e59f9cbb32407aebd7d313bc46a53d6229219214f92a413a5febffaa544e"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part032",
+      "bytes": 268435456,
+      "sha256": "f92baa3d0679c447a47d283e8a3d150da0b8cc01cbf956b70a5e6036fe4deb90"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part033",
+      "bytes": 268435456,
+      "sha256": "4407bd6586d3c1fb54ae6a7afceeaacaf757f1b86962771483a088eddc7c277c"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part034",
+      "bytes": 268435456,
+      "sha256": "22a4b29557b4ceb2930ce94f8de15dde093e46a894503b88bc2819a1cee85af0"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part035",
+      "bytes": 268435456,
+      "sha256": "51ff33d3db122cd968bb9b607d542af5da808d7324958d4981d9662d4023fbdf"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part036",
+      "bytes": 268435456,
+      "sha256": "88b268384491b6493d0ba198df1309184ff66dc6d273a4a6915c3b72c7d67b97"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part037",
+      "bytes": 268435456,
+      "sha256": "96c4599903a72dd13a61e62923558b090c2664b5898017e1cba01f528de085a6"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part038",
+      "bytes": 268435456,
+      "sha256": "05c910eea2fcd9b1ce65682b4b8b0bcb3982f1410bf1dfdf56ce82a5e71a26f1"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part039",
+      "bytes": 268435456,
+      "sha256": "5dedfd0a3d6e705b452e92d5caecc74720ab9a793b32d2dea76272ab031e618a"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part040",
+      "bytes": 268435456,
+      "sha256": "7f3f2cc8b765b593d0afdfffdffa5a7758d940a8d641ad5457e836fd3f897370"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part041",
+      "bytes": 268435456,
+      "sha256": "59d765f3fc36241847825990849ac75c8e69b9f59b455ad8e050515475f8a1d9"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part042",
+      "bytes": 268435456,
+      "sha256": "2a798d6f1986c60f584e09298141481c0e4f4840a7908069810cf048949c0a55"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part043",
+      "bytes": 268435456,
+      "sha256": "c17fdeb519c1e2069f67bbca119bb7da260374764b1c2809633f35be074a3c95"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part044",
+      "bytes": 268435456,
+      "sha256": "191de21d9a230536d620748c7caeb2961462b9ba7d14d827245e8400ed6c22cc"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part045",
+      "bytes": 268435456,
+      "sha256": "9b648e7b48736fc372a823d019a7ccf545c83413564c01514f0af2783ba77a9c"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part046",
+      "bytes": 268435456,
+      "sha256": "7f2cc505818adc91d69ad349566084f9a1e83175eb532b06f10c9948d9455bbd"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part047",
+      "bytes": 268435456,
+      "sha256": "871560c67c172881aad3d67fa37a3f48827d5c7798b8f60938ace1a248622c0d"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part048",
+      "bytes": 268435456,
+      "sha256": "fa38f59d9a0cd3486251d5a9ecf0d0913169847b04ad5f93eaef6317db282157"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part049",
+      "bytes": 268435456,
+      "sha256": "7a9b8f8cf2bb5b87d08c45b4c560f3b5326ee567f988b8b147191e1d323f8c6d"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part050",
+      "bytes": 268435456,
+      "sha256": "acd421fa67f76ba372a9e310297b2abc2a595776e9542d9ec69e213086ac6ec6"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part051",
+      "bytes": 268435456,
+      "sha256": "a3000f42d43b0eb5e40e8066a124bbcb9d2d7c2206204485a3feda7c60b7ae28"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part052",
+      "bytes": 268435456,
+      "sha256": "0a2e558308632e0baedba8fac153d831108fce7ebcdebe27359b7ea0f95e8d25"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part053",
+      "bytes": 268435456,
+      "sha256": "1e2fc2e52a433967a2e7bb8458b453f1f83738867da2d161e007edb6bda95a8f"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part054",
+      "bytes": 268435456,
+      "sha256": "41eff82e005a12ba1f2dada3dd22c8b7fb3d87d11cda0ff02cea885271fd0af3"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part055",
+      "bytes": 268435456,
+      "sha256": "9bc71824aa5647bd4be1d4aa54e1fff10d134dd5f2dcb734d4a4d54e1e15534c"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part056",
+      "bytes": 268435456,
+      "sha256": "955000c952d56e709ce2d7c6628fb5be38810ed2624691006b03f73c6f522980"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part057",
+      "bytes": 268435456,
+      "sha256": "f2fbdd2b77b7850a9febef5812346035ae753ae8639d24713fe31643465305dc"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part058",
+      "bytes": 268435456,
+      "sha256": "4191ac3b4cab10eb06084e36cc4fcc018fb8ab5ecc3d49c1b013af143322c25b"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part059",
+      "bytes": 268435456,
+      "sha256": "1c24bb22916b65e3a949b56a823821e1972f32b658365b8714666611c20acdf7"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part060",
+      "bytes": 268435456,
+      "sha256": "86a0d8da43dbd90265240bf9d492e96d182a7449daf29b0bbc97d231f8c8a168"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part061",
+      "bytes": 268435456,
+      "sha256": "38c5ce369685e2004bbb18a529c425851c4dce52201d611516c877d5edf8090d"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part062",
+      "bytes": 268435456,
+      "sha256": "2931b61b3d6c8814a5177f79f0123d6fca8715985f019fe63b86c4764554fc1d"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part063",
+      "bytes": 268435456,
+      "sha256": "ce3f241c7d2bc212a2ac0a6c9b7fb6c687ce8f2c48fc541add1f10dafe31feb1"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part064",
+      "bytes": 268435456,
+      "sha256": "e1a1c762ab3351b4e9aabb65ddd72fe59b09b06cbbd1d535501f48ac58760f4c"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part065",
+      "bytes": 268435456,
+      "sha256": "9eea9f6cce7a567009171e92a81ba67d584874cc093074adb69f48aa9ea7b17a"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part066",
+      "bytes": 268435456,
+      "sha256": "b17f4d0072ad2e24335762a881a773fa09a1cbaf226a007722b439a09514f08d"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part067",
+      "bytes": 268435456,
+      "sha256": "515eea298b486fad145a75edf2e048b53d620e0e0362830c1a9d507c968a1b5d"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part068",
+      "bytes": 268435456,
+      "sha256": "ea08af49f13a426b707943057f89e66776a76cbd94601928ee44d0a8082482c6"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part069",
+      "bytes": 268435456,
+      "sha256": "cdc9a14791ff947c5f53c3ecd30c937d817deabdaa72be50c9a7febe3cb72e67"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part070",
+      "bytes": 268435456,
+      "sha256": "825bdda7916accf02d73f9197bfcc2095f060267f7706ea1bf45a6ff50a562f8"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part071",
+      "bytes": 268435456,
+      "sha256": "09c0d0b444ad7c1c046bcf32a60c7256539ebbd699a0b5b7c439e6c6d06273b9"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part072",
+      "bytes": 268435456,
+      "sha256": "b3dd3db00977cd54faf9c04fdfb57bd6c67ac906c89ee2ca47e09de2d23364c2"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part073",
+      "bytes": 268435456,
+      "sha256": "fd1bea8b67995e67047b2999d17dc3b545a6c5e68b3c34577fe6c976c46b5b8d"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part074",
+      "bytes": 268435456,
+      "sha256": "b51f0773d8bee1d0c638a2ec6887d45a5e4c5822b7275d98dfeb97ce4dc6e3c0"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part075",
+      "bytes": 268435456,
+      "sha256": "3da253bb0cd1b52e9cbab6c79c17a180a3106180565d4b7b074e22f7107c28b9"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part076",
+      "bytes": 268435456,
+      "sha256": "c8d9d2e6f200cd5afec691f779889e7264c7d52f63da4022d8f6748181df60a6"
+    },
+    {
+      "name": "PetraM-2p5D.zip.part077",
+      "bytes": 252407299,
+      "sha256": "2b0535c9a51c3a120ce194b91e8866625a322d65e4385581d87f0a814398a0a0"
+    }
+  ]
+}

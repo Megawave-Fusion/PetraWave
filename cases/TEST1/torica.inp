@@ -1,0 +1,250 @@
+5F
+ &toric_mode
+!
+!  Read by the program calling toric
+!
+      toricmode = "toric"
+!
+!  Accepted values: "equil", "toric", "ssfpql", "sumnph",
+!                   "qldce", "qldci", "fppmod"
+!
+  /
+
+ &toricainp
+!
+!  Read from subroutine hfread, "contained" in t4_torica
+!
+       isol   = 1,
+!                           =  0 : diagnostic mode
+!                           =  1 : solution of the wave equations, Maxwellian
+!                           =  2 : same, quasilinear minority
+!                           >  0 : ions with quasilinear distrib.
+       nvrb   =   3,
+       nelm   = 1800,
+       ntt    =  64,
+       nmod   =  31,
+
+       nptvac =  -1,
+       mxmvac =  15,
+!                         It is recommented not to exceed MXMVAC = 15
+       freqcy = 30.5E6,
+       nphi   = 12,
+       antlen = 50.0,
+       antlc  = 1.2,
+       theant = 0.,
+
+       iflr   = 1,
+       ibweld = 1,
+
+       ibpol  = 1,
+       iqtor  = 1,
+       icoll  = 0,
+       enhcol = 1.,
+!                        Must be very large (10^5) to have any effect
+       imdedg = 2,
+       iezvac = 1,
+       icosig = 0,
+!                        Use ICOSIG <> 0 only in exceptional cases!
+       iregax = 0,
+!                        IREGAX=1 and intchb > 0 recommended when
+!                        IBW are propagative near the magnetic axis
+       mastch = 3,
+       lenwrd = 8,
+
+       iout   = 0,
+       iwdisk = 1,
+       idlout = 1,
+       ipltht = 0,
+       io_ncdf= 1,
+
+       zeff = 1.5,
+       bscale = 12,
+       use_incore = .true.,
+       scratchpath = '/tmp/',
+       timing_on = .true.
+ /
+
+ &equidata
+!
+!  Read from subroutine equi_master in module mod_equil
+!
+      igsmhd = 1,
+!                               = 1: from g_file (elaborated by i2mex)
+!                               = 0: analytic
+!
+      intchb = 7,
+!                               <=0: spline interpolation
+!                               >0: chebyshev interpolation
+!                                   of order m = min(12, max(5,intchb))
+      dist_plafars = 0.
+!                               Distance plasma-faraday shield (cm)
+!                               (counted from scrape-off edge)
+      dist_plaant = 8.0
+!                               Distance plasma-antenna (cm)
+!                               (idem, .ge. dist_plafars)
+      dist_plawall(1) = 18.0
+      dist_plawall(2) = 35.
+      dist_plawall(3) =  9.
+      dist_plawall(4) = 30.
+!                              Distance plasma-wall (cm)
+!                              (1-4) : outer, up, inner, down
+!                              (idem, .ge. dist_plaant)
+!
+!  The following data are used only with a default analytic equilibrium
+!  (igsmhd <= 0).
+!
+      rtor   = 167.0        ! Major radius (cm)
+      rplasm = 45.0         ! Plasma radius (cm)
+!
+      ashift = 5.0          ! Shafranov Shift
+      aellip = 1.25         ! Ellipticity on axis
+      sellip = 1.60         ! Ellipticity at separatrix
+      strian = -0.22        ! Triangularity at separatrix
+      iudsym = 1
+      azvert = -5.0
+      strigz = 0.
+      sp_xs1 = 0.
+!
+      bzero  = 2.08         ! Magnetic field at the geometric center
+      aicurr = 750.         ! Toroidal current (kA)
+      ppjte = 2.0
+      ppjti = 1.5
+
+      idprof = 1
+!                              =  0 : analytic profiles
+!                              = +1 : Profiles from external file
+!
+!  The following data are used only with analytic profiles (iprodf = 0)
+!
+      nspec  = 2
+!                               Number of ion species
+!                               Should not exceed parameter nspmx
+      mainsp = 1             ! Reference species (for charge neutrality)
+
+      atm(1) = 2.            ! Atomic mass
+      atm(2) = 1.
+!     atm(3) = 2. 
+!     atm(4) = 16.
+
+      azi(1) = 1.            ! Atomic charge
+      azi(2) = 1.
+!     azi(3) = 1.
+!     azi(4) = 7.
+
+      aconc(2) = 0.06        ! Concentrations (n_i/n_e)
+!     aconc(3) = 0.02  
+!     aconc(4) = 0.0045
+
+      denec  = 6.5E13        ! Central electron density (cm^-3)
+
+      tempec = 2.5           ! Central electron temperature (keV)
+
+      tempic(1) = 2.0        ! Central ion temperature (keV)
+      tempic(2) = 2.0  
+!     tempic(3) = 8.0  
+
+      ppnei = 3.5            ! Inner power in the density profile
+      ppnee = 0.500          ! Outer power in the density profile
+
+      pptei = 1.5       ! Inner power in the electron temperature profile
+      pptee = 1.0       ! Outer power in the electron temperature profile
+
+      pptii(1) = 2.0    ! Inner power in the ion temperature profile
+      pptie(1) = 1.0    ! Outer power in the ion temperature profile
+      pptii(2) = 2.0  
+      pptie(2) = 1.0  
+!     pptii(3) = 4.0  
+!     pptie(3) = 1.5  
+
+      dnsepr = 1.8E13,    ! Density at the last closed surface
+      tesepr = 0.20,      ! Electron temperature at the last closed surface
+      tisepr(1) = 0.20,   ! Ion temperature at the last closed surface
+      tisepr(2) = 0.20,
+!     tisepr(3) = 10.,
+
+      so_thickness = 0., ! Scrape-off thickness (cm)
+      gldn   = 3.0,      ! Density gradient length in scrape-off
+      glte   = 3.,       ! Electron temperature gradient length in scrape-off
+      glti(1)   = 3.,    ! Ion temperature gradient length in scrape-off
+      glti(2)   = 3.,
+
+      inputpath   = './'
+      profnt_file = 'profnt_19314a'
+      equil_file  = 'equigs_19314'
+/
+
+ &gfreadinp
+!
+! Read from subroutine gfread in module mod_equil, only if igsmhd = 2
+!
+    gfile = 'g019314.T06500'
+!'/afs/ipp/home/m/mab/toric/ref4/aug19314/g019314.T06500'
+!
+!                               ! JET:     'g051640.55112'    (bad!)
+!                               !          'g058094.45383'
+!                               ! D3D:     'g087596.01800'    (bad!)
+!                               !          'g099725.01000'
+!                               !          'g096161.01500'
+!                               ! NSTX:    'g103875.nstx'
+!                               ! Alcator: 'g1000623015.00780'
+!                               ! AsdexU   'g015800.T04000'
+!                               !          'g017299.T03400'
+!                               !          (requires nmhd=33, ntheta=65)
+!
+    nmhd     = 165              ! number of radial psi points default=201
+    ntheta   = 129              ! number of "theta" points default = 129
+
+    i2mex_LAST_NORM_SURFACE_IS = 0.90
+!                               ! Name speaks for itself
+    ic1 = 2                     ! index of first (non-singular) surface
+    inc = -1                    ! index of last surface
+!                               ! (-1: makes it equal to npsi)
+    imom1 =  10                 ! Number of Fourier modes per mag. surface
+ /
+
+ &ssfpqlinp
+      power = 4.0,
+      iex_sumnph = 0,
+      joutql = 1,
+      nrdpsi = 101,
+      legmod = 6,
+      idlout = 1,
+      path_to_t4data  = '/home/mab/toric/base5/output/'
+      t4data_file     = 'toric.data.1749'
+      iwrdql = 1,
+      timing_on = .true.
+ /
+
+ &spectrainp
+      num_runs = 14,
+      path_toric = '/home/mab/toric/base5/input/aug19314/',
+      files_toric(1) = 'toric.data.308',
+      files_toric(2) = 'toric.data.311',
+      files_toric(3) = 'toric.data.312',
+      files_toric(4) = 'toric.data.313',
+      files_toric(5) = 'toric.data.314',
+      files_toric(6) = 'toric.data.315',
+      files_toric(7) = 'toric.data.316',
+      files_toric(8) = 'toric.data.317',
+      files_toric(9) = 'toric.data.318',
+      files_toric(10) = 'toric.data.319',
+      files_toric(11) = 'toric.data.320',
+      files_toric(12) = 'toric.data.321',
+      files_toric(13) = 'toric.data.322',
+      files_toric(14) = 'toric.data.323',
+      path_felice = '/home/mab/toric/base0new/output/jet/',
+      file_felice = 'felice.spc.359'
+      i_spectre = 2,
+      jpole = 4,
+      width = 18.0,
+      wgap = 20.,
+      phase = 180.,
+      iout = 1
+    /
+
+  &tofppmodinp
+      power_MW = 4.,
+      numpsi = 5,
+      path_to_t4data = './',
+      t4data_file = 'toric.data'
+   /

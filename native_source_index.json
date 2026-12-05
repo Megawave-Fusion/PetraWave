@@ -1,0 +1,689 @@
+{
+  "batched_real_hot_provider": {
+    "source": "benchmarks/hd28_hd07_independent_2p5d/batched_real_hot_provider.py",
+    "sha256": "99f642de40c8ad51b53e25bd92343487ad418ea327f7c1f2359528d4e5f99e3f",
+    "symbols": [
+      "BatchedRealHotProvider",
+      "FullModalHotProvider",
+      "broaden",
+      "diel",
+      "electron_response",
+      "ion_response",
+      "math",
+      "np",
+      "toric_ibw_eld_surface",
+      "wofz"
+    ]
+  },
+  "field_aligned_c0_trial": {
+    "source": "benchmarks/hd28_hd07_independent_2p5d/field_aligned_c0_trial.py",
+    "sha256": "baa8fbf84f49991a462fea5acaed347ecd2339199763a85dd451904bd640e993",
+    "symbols": [
+      "angular_rule",
+      "angular_samples",
+      "curl_samples",
+      "curl_trial",
+      "element_forms",
+      "epsilon_0",
+      "mfem",
+      "mu_0",
+      "np",
+      "radial_lift",
+      "segment",
+      "sparse",
+      "surface_forms"
+    ]
+  },
+  "build_regular_spin_core": {
+    "source": "benchmarks/hd28_hd07_independent_2p5d/build_regular_spin_core.py",
+    "sha256": "e55c207595007ae4282c62a71b5d77242accf7fdc4667a16cc843276dffd3ad0",
+    "symbols": [
+      "IndependentAnalyticHotProvider",
+      "condense",
+      "disk_forms",
+      "epsilon_0",
+      "equilibrated",
+      "eval_jacobi",
+      "local_map",
+      "np",
+      "radial",
+      "ratio",
+      "ring_forms",
+      "sparse"
+    ]
+  },
+  "build_field_aligned_c0_boundaries": {
+    "source": "benchmarks/hd28_hd07_independent_2p5d/build_field_aligned_c0_boundaries.py",
+    "sha256": "fa76be38353973e75dbc6993f48e81331a4def215dc7b2e4245f6d8fbc30ded4",
+    "symbols": [
+      "angular_samples",
+      "bases",
+      "frame",
+      "np",
+      "trace_map"
+    ]
+  },
+  "build_shaped_modal_vacuum": {
+    "source": "benchmarks/hd28_hd07_independent_2p5d/build_shaped_modal_vacuum.py",
+    "sha256": "0b1dbb2261cb257751ecc8c997e9e03990e694fc82836a92fce82f2159874a29",
+    "symbols": [
+      "BarycentricInterpolator",
+      "TORIC_C",
+      "assemble",
+      "bases",
+      "build_input_only_toric_equivalent_source",
+      "curl",
+      "curl_oracle",
+      "divergence",
+      "epsilon_0",
+      "frame",
+      "mu_0",
+      "np",
+      "ratio",
+      "sparse"
+    ]
+  },
+  "build_native_input_driven_exterior": {
+    "source": "benchmarks/hd28_hd07_independent_2p5d/build_native_input_driven_exterior.py",
+    "sha256": "5c40b642789d268461a45647bcd7e8248a95b1e51aaed9d99dcc230a5122daa5",
+    "symbols": [
+      "TORIC_C",
+      "np",
+      "refined_columns",
+      "splu"
+    ]
+  },
+  "refine_p7_edge_angular_trial": {
+    "source": "benchmarks/hd28_hd07_independent_2p5d/refine_p7_edge_angular_trial.py",
+    "sha256": "d15166ee138db7118467c91078a081fd512b4ee582635aae679d8ab832e1526f",
+    "symbols": [
+      "angular_change",
+      "angular_rule",
+      "curl_delta",
+      "curl_trial",
+      "mu_0",
+      "np",
+      "radial_lift",
+      "segment"
+    ]
+  },
+  "audit_direct_order_six_physical_ring": {
+    "source": "benchmarks/hd28_hd07_independent_2p5d/audit_direct_order_six_physical_ring.py",
+    "sha256": "9ea9337ad43d092f16ecdb9ed7b169363a191e9788f22f1de126eb0247995d94",
+    "symbols": [
+      "CHANNELS",
+      "direct_matrix",
+      "element_forms",
+      "np"
+    ]
+  },
+  "solve_driven_c0_edge_control": {
+    "source": "benchmarks/hd28_hd07_independent_2p5d/solve_driven_c0_edge_control.py",
+    "sha256": "93714a75e515cdfd914f9a1902d380ba9e178e8e19af5606c3e5c6683f1742c6",
+    "symbols": [
+      "equilibrated",
+      "factor_patch_element"
+    ]
+  },
+  "drive_p7_vacuum_trace_pair": {
+    "source": "benchmarks/hd28_hd07_independent_2p5d/drive_p7_vacuum_trace_pair.py",
+    "sha256": "f473cc83c53bb51fa4769d40b5575993507179137effbdd71ce1bb41eb44d9f6",
+    "symbols": [
+      "adjacent_trace_inverse",
+      "drive",
+      "np"
+    ]
+  },
+  "recover_graded_p7_drive": {
+    "source": "benchmarks/hd28_hd07_independent_2p5d/recover_graded_p7_drive.py",
+    "sha256": "3a2a3a9c35ae767573ce9c560cdee72a9216359a845ca1e182b080f49ec51e9d",
+    "symbols": [
+      "equilibrated",
+      "np",
+      "recover_element"
+    ]
+  },
+  "audit_shorted_port_work_20261119": {
+    "source": "benchmarks/hd28_hd07_independent_2p5d/audit_shorted_port_work_20261119.py",
+    "sha256": "8f45f8898dedc21d446b4482c1a30be82ebf36622effb35bbbfcd90c8933802f",
+    "symbols": [
+      "IndependentAnalyticHotProvider",
+      "np",
+      "port",
+      "ratio"
+    ]
+  },
+  "observe_field_aligned_c0_power": {
+    "source": "benchmarks/hd28_hd07_independent_2p5d/observe_field_aligned_c0_power.py",
+    "sha256": "4f319c2189f1e2d0e829a50786a3e170fe325517d731f491b382a0774f95ca42",
+    "symbols": [
+      "CHANNELS",
+      "epsilon_0",
+      "lagrange",
+      "np",
+      "products",
+      "projection",
+      "radial_rule",
+      "ring_points",
+      "state",
+      "synthesize"
+    ]
+  },
+  "observe_free_angular_edge_power": {
+    "source": "benchmarks/hd28_hd07_independent_2p5d/observe_free_angular_edge_power.py",
+    "sha256": "e03cfbbbb337837298455b6b427df62f7197f4d3b4438fd5d42ea4bdf23cde1d",
+    "symbols": [
+      "CHANNELS",
+      "epsilon_0",
+      "np",
+      "signed_work",
+      "synthesize"
+    ]
+  },
+  "observe_complete_mixed_order_disk_field": {
+    "source": "benchmarks/hd28_hd07_independent_2p5d/observe_complete_mixed_order_disk_field.py",
+    "sha256": "2bdc205238a5f89b220a06c185ab2141f48d921c32df7a6328e1f72e8e29f6bf",
+    "symbols": [
+      "angular_samples",
+      "core_modes",
+      "fields",
+      "np",
+      "physical_slope",
+      "sample_field",
+      "segment",
+      "synth"
+    ]
+  },
+  "compare_field_aligned_c0_drive": {
+    "source": "benchmarks/hd28_hd07_independent_2p5d/compare_field_aligned_c0_drive.py",
+    "sha256": "61f4ddb34e5c1c6369dc93e6a6fc6eff8f0dc2f49ed64916510199acf9422243",
+    "symbols": [
+      "core_modes",
+      "np",
+      "physical_slope",
+      "radial",
+      "synth"
+    ]
+  },
+  "test1_refined_angular_inputs": {
+    "source": "benchmarks/hd28_hd07_independent_2p5d/test1_refined_angular_inputs.py",
+    "sha256": "214f077963c8f020b49d5d08b78b16adc458d811b7af9a4ca1d87cca427ea637",
+    "symbols": [
+      "configure_material",
+      "configure_vacuum",
+      "np",
+      "resample"
+    ]
+  },
+  "assemble_test1_converged_cells": {
+    "source": "benchmarks/hd28_hd07_independent_2p5d/assemble_test1_converged_cells.py",
+    "sha256": "b4c2d53e3eff5db285714b0aa69f81a56366a6434eb14ba10d570883c6925a5f",
+    "symbols": [
+      "basis_at",
+      "composite",
+      "integrate",
+      "mfem",
+      "np"
+    ]
+  },
+  "drive_test1_native_disk": {
+    "source": "benchmarks/hd28_hd07_independent_2p5d/drive_test1_native_disk.py",
+    "sha256": "e63dcafa0868f67c5ec65fb55bc5649dbb00446870167b6c03785ee376b2c2e3",
+    "symbols": [
+      "M",
+      "N",
+      "basis_at",
+      "integrate_cell",
+      "np",
+      "regular_frame",
+      "vacuum_faces"
+    ]
+  },
+  "test1_vacuum_weak_operator": {
+    "source": "benchmarks/hd28_hd07_independent_2p5d/test1_vacuum_weak_operator.py",
+    "sha256": "0d65a92624c8b66493a1be9649f8bb3ef799c17eef7e188d981f614b904ce54c",
+    "symbols": [
+      "SimpleNamespace",
+      "Test1Vacuum",
+      "ToricEffectiveRadialMesh",
+      "native_load",
+      "np",
+      "read_equilibrium",
+      "scalar"
+    ]
+  },
+  "test1_discrete_hermite_core": {
+    "source": "benchmarks/hd28_hd07_independent_2p5d/test1_discrete_hermite_core.py",
+    "sha256": "f86a947d0d26cf8636639c2d19d786fa4aedaa1ce3fe759c5a88aaa88cd0b235",
+    "symbols": [
+      "CubicHermiteSpline",
+      "DiscreteCore",
+      "basis_at",
+      "curl_test_rows",
+      "hermite",
+      "independent_rows",
+      "lu_factor",
+      "lu_solve",
+      "np",
+      "null_space",
+      "plasma_surface_blocks"
+    ]
+  },
+  "test1_factored_axis_tangent": {
+    "source": "benchmarks/hd28_hd07_independent_2p5d/test1_factored_axis_tangent.py",
+    "sha256": "396acc85f94066513cdc25d0cf3207ccce26adad5189b979eb23a599f783542c",
+    "symbols": [
+      "RegularAxisTangent",
+      "cheb",
+      "fitted_series",
+      "np",
+      "read_equilibrium",
+      "scalar"
+    ]
+  },
+  "solve_test1_native_exterior_once": {
+    "source": "benchmarks/hd28_hd07_independent_2p5d/solve_test1_native_exterior_once.py",
+    "sha256": "23c5477140f410afebaba1e1bf72cfabc85a8985c61a3a20cd477388e483aaf7",
+    "symbols": [
+      "BalancedLU",
+      "Exterior",
+      "digest",
+      "hashlib",
+      "lu_factor",
+      "lu_solve",
+      "np"
+    ]
+  },
+  "test1_species_observer": {
+    "source": "benchmarks/hd28_hd07_independent_2p5d/test1_species_observer.py",
+    "sha256": "6be1bab5b36a5df4d65a5d823a1c6b254e8b874c0bbc57e5ebc202bdc1b5c32b",
+    "symbols": [
+      "HeatingSurface",
+      "M",
+      "PROTON_MASS_KG",
+      "SpeciesMaterial",
+      "TORIC_ELCHAR_STATC",
+      "TORIC_ELMASS_G",
+      "TORIC_LIGHT_SPEED_M_S",
+      "TORIC_PTMASS_G",
+      "TORIC_VLIGHT_CM_S",
+      "Test1ConstitutiveInputs",
+      "ibw_surface",
+      "np",
+      "surface_geometry"
+    ]
+  },
+  "compare_test1_independent_drive": {
+    "source": "benchmarks/hd28_hd07_independent_2p5d/compare_test1_independent_drive.py",
+    "sha256": "ea9b4b9db3b44695cd2300675a1270c20edd34269832a4aa99fce5b69c0691f7",
+    "symbols": [
+      "NativeCubic",
+      "np",
+      "poly"
+    ]
+  },
+  "check_test1_finest_species": {
+    "source": "benchmarks/hd28_hd07_independent_2p5d/check_test1_finest_species.py",
+    "sha256": "684201777bffc16fdb7c779661569d6ef50fe0704f87d13fb1a864b531ef8395",
+    "symbols": [
+      "np",
+      "panel_edges"
+    ]
+  },
+  "compare_test1_dyadic_species": {
+    "source": "benchmarks/hd28_hd07_independent_2p5d/compare_test1_dyadic_species.py",
+    "sha256": "bf5af0871139ce640608c2fcdb2b6da9261e58fc07761cb50af246d978923d9a",
+    "symbols": [
+      "integrate_values",
+      "np",
+      "rule"
+    ]
+  },
+  "prepare_test1_aug_inputs": {
+    "source": "benchmarks/hd28_hd07_independent_2p5d/prepare_test1_aug_inputs.py",
+    "sha256": "d094fdc56c0537005e81b77dae027d9af83cf08988578667d0db5add7968e578",
+    "symbols": [
+      "np",
+      "profile_data",
+      "read_equilibrium",
+      "surfaces"
+    ]
+  },
+  "build_test1_native_domain": {
+    "source": "benchmarks/hd28_hd07_independent_2p5d/build_test1_native_domain.py",
+    "sha256": "cb933ddfc658f06dedf0595a457e8ba9d51fa6538bc8a53a2e194061a6ea0cbd",
+    "symbols": [
+      "fitted_series",
+      "np",
+      "re",
+      "scalar"
+    ]
+  },
+  "input_only_toric_equivalent_antenna_source": {
+    "source": "benchmarks/hd28_hd07_independent_2p5d/input_only_toric_equivalent_antenna_source.py",
+    "sha256": "3b3d280ea6349bc0993001bf45df8107dc0134c48f4aaacb25452a81e2102ccc",
+    "symbols": [
+      "Any",
+      "InputOnlyToricEquivalentSourceRecord",
+      "Iterable",
+      "Path",
+      "TWO_PI",
+      "ToricAntennaSource",
+      "ToricEquvacInputGeometry",
+      "_fft_coefficients",
+      "build_input_only_toric_equivalent_source",
+      "dataclass",
+      "np",
+      "sha256",
+      "toric_local_basis"
+    ]
+  },
+  "observe_driven_channel_work": {
+    "source": "benchmarks/hd28_hd07_independent_2p5d/observe_driven_channel_work.py",
+    "sha256": "8cff1cecc35bbacb38262a648b81ff47dcbb182f051c90b0aa4419e6fa8eee7f",
+    "symbols": [
+      "CHANNELS",
+      "np",
+      "radial_rule"
+    ]
+  },
+  "factorized_full_hot_provider": {
+    "source": "benchmarks/hd28_hd07_independent_2p5d/factorized_full_hot_provider.py",
+    "sha256": "fcdb9958f453debf79886525860ab6f07e4e091aad2fd61ce1caf99626055b15",
+    "symbols": [
+      "FullModalHotProvider",
+      "IndependentAnalyticHotProvider",
+      "full_components",
+      "np",
+      "toric_channel_matrices_to_dense",
+      "toric_flr_modal_matrix",
+      "toric_local_dielectric",
+      "toric_mixed_electron_channel_matrices",
+      "toric_radial_state_embedding",
+      "toric_ttmp_channel_matrices"
+    ]
+  },
+  "audit_native_shorted_vacuum_band": {
+    "source": "benchmarks/hd28_hd07_independent_2p5d/audit_native_shorted_vacuum_band.py",
+    "sha256": "f3a863cce93e867912e3c52d189159002ffd1e1c7d49f56bda139089f6361f69",
+    "symbols": [
+      "IndependentAnalyticHotProvider",
+      "ratio"
+    ]
+  },
+  "audit_independent_cylindrical_edge_rows": {
+    "source": "benchmarks/hd28_hd07_independent_2p5d/audit_independent_cylindrical_edge_rows.py",
+    "sha256": "338ab7f839d14df0ae0c188121a1a86a155247f748e79193609aad5b7384154f",
+    "symbols": [
+      "curl_samples",
+      "cylindrical_field_and_curl",
+      "epsilon_0",
+      "mu_0",
+      "norm",
+      "np",
+      "ring_forms"
+    ]
+  },
+  "solve_native_input_knot_annulus": {
+    "source": "benchmarks/hd28_hd07_independent_2p5d/solve_native_input_knot_annulus.py",
+    "sha256": "61120851a5907342c6821fbf12b6bde95e5d0e5f4ad746523ecdf87742746f0c",
+    "symbols": [
+      "adjacent_trace_inverse",
+      "equilibrated",
+      "lu_factor",
+      "lu_solve",
+      "mapped_array",
+      "np",
+      "sparse",
+      "splu"
+    ]
+  },
+  "audit_antenna_to_plasma_transfer_nmod15": {
+    "source": "benchmarks/hd28_hd07_independent_2p5d/audit_antenna_to_plasma_transfer_nmod15.py",
+    "sha256": "16c7ac630307cd06dca42f149a442f8ff63e79e6f936817abc1297417c83b250",
+    "symbols": [
+      "TORIC_C"
+    ]
+  },
+  "run_field_aligned_c0_drive": {
+    "source": "benchmarks/hd28_hd07_independent_2p5d/run_field_aligned_c0_drive.py",
+    "sha256": "caa68d0435f9cfd9c582dc3a2d1f51aa1387db952d393f6a664e16609359cd83",
+    "symbols": [
+      "CHANNELS"
+    ]
+  },
+  "audit_field_aligned_c0_trial": {
+    "source": "benchmarks/hd28_hd07_independent_2p5d/audit_field_aligned_c0_trial.py",
+    "sha256": "282384aa76da973f0e7a0e36c67edb2749da61df9f1e8263d7ded396c451eb36",
+    "symbols": [
+      "lagrange",
+      "np"
+    ]
+  },
+  "assemble_test1_radial_plasma": {
+    "source": "benchmarks/hd28_hd07_independent_2p5d/assemble_test1_radial_plasma.py",
+    "sha256": "8c748488141145571679379035026097b75b348c9967419ba0cf3374bdb85c09",
+    "symbols": [
+      "basis_at",
+      "integrate",
+      "mfem",
+      "np",
+      "plasma_surface_blocks"
+    ]
+  },
+  "toric_equvac_input_geometry": {
+    "source": "benchmarks/hd28_hd07_independent_2p5d/toric_equvac_input_geometry.py",
+    "sha256": "b48592ef642633053f343539f15195fe659cd61919e13f1368753f8b68d3f9ac",
+    "symbols": [
+      "AnalyticCaseInput",
+      "Any",
+      "Path",
+      "TORIC_LIGHT_SPEED_M_S",
+      "TWO_PI",
+      "ToricEffectiveRadialMesh",
+      "ToricEquvacInputGeometry",
+      "ToricRotDivMetric",
+      "asdict",
+      "dataclass",
+      "math",
+      "np",
+      "parse_simple_namelist"
+    ]
+  },
+  "audit_test1_independent_source": {
+    "source": "benchmarks/hd28_hd07_independent_2p5d/audit_test1_independent_source.py",
+    "sha256": "f4f09ad799b48194cc616737cf2afb0391e342c330957e8023a8391e5ac4a49d",
+    "symbols": [
+      "SimpleNamespace",
+      "TORIC_LIGHT_SPEED_M_S",
+      "ToricEffectiveRadialMesh",
+      "ToricEquvacInputGeometry",
+      "native_load",
+      "np",
+      "scalar"
+    ]
+  },
+  "test1_plasma_weak_operator": {
+    "source": "benchmarks/hd28_hd07_independent_2p5d/test1_plasma_weak_operator.py",
+    "sha256": "c8a740e0409b8a2a7c88fc254d711d4141a4197e6b9c5da3ee260eec49c38945",
+    "symbols": [
+      "ToricRotDivMetric",
+      "curl_blocks",
+      "full_components",
+      "ibw_surface",
+      "np",
+      "plasma_surface_blocks",
+      "surface_geometry",
+      "toric_ctjflr"
+    ]
+  },
+  "rebuild_test1_stock_core_from_native": {
+    "source": "benchmarks/hd28_hd07_independent_2p5d/rebuild_test1_stock_core_from_native.py",
+    "sha256": "8faa6e2a59171f1225edd04413d0539e8ed0d9913a3f3946dd1f2674268cabf1",
+    "symbols": [
+      "M",
+      "WIDTH",
+      "hermite",
+      "independent_rows",
+      "np",
+      "plasma_surface_blocks"
+    ]
+  },
+  "test1_constitutive_inputs": {
+    "source": "benchmarks/hd28_hd07_independent_2p5d/test1_constitutive_inputs.py",
+    "sha256": "fb5d37a83aed4b92ac2972e286485d1acb0ec148277b2ef2fc9844bc1b3b43bb",
+    "symbols": [
+      "PROTON_MASS_KG",
+      "Path",
+      "TORIC_ELCHAR_STATC",
+      "TORIC_LIGHT_SPEED_M_S",
+      "TORIC_PTMASS_G",
+      "TORIC_VLIGHT_CM_S",
+      "Test1ConstitutiveInputs",
+      "Test1MagneticField",
+      "_ToricUniformSpline",
+      "brentq",
+      "np",
+      "profile_data",
+      "scalar",
+      "toric_dieltn_coefficients"
+    ]
+  },
+  "independent_analytic_hot_provider": {
+    "source": "benchmarks/hd28_hd07_independent_2p5d/independent_analytic_hot_provider.py",
+    "sha256": "e90bc71c5595cfad17771f528e2314f68fc493ef4472a789ffe74cd03833a80e",
+    "symbols": [
+      "AnalyticCaseInput",
+      "AnalyticHotProfiles",
+      "Any",
+      "IndependentAnalyticHotProvider",
+      "Iterable",
+      "PROTON_MASS_KG",
+      "Path",
+      "STAGE_COMPONENTS",
+      "TORIC_ELCHAR_STATC",
+      "TORIC_ELMASS_G",
+      "TORIC_LIGHT_SPEED_M_S",
+      "TORIC_PTMASS_G",
+      "TORIC_VLIGHT_CM_S",
+      "TWO_PI",
+      "ToricPoloidalModalKernel",
+      "ToricRotDivMetric",
+      "_ToricUniformSpline",
+      "_sha256",
+      "build_toric_poloidal_hot_banded_modal_kernel",
+      "build_toric_poloidal_hot_modal_kernel",
+      "dataclass",
+      "hashlib",
+      "json",
+      "math",
+      "np",
+      "parse_simple_namelist",
+      "toric_corote",
+      "toric_ctjflr",
+      "toric_dieltn_coefficients",
+      "toric_ibw_eld_surface",
+      "toric_tbroic_x0"
+    ]
+  },
+  "test1_ibw_eld_response": {
+    "source": "benchmarks/hd28_hd07_independent_2p5d/test1_ibw_eld_response.py",
+    "sha256": "61c3b172970a1b338eacd98dc731909150bffadff55ac054c60d4c89a006e029",
+    "symbols": [
+      "PROTON_MASS_KG",
+      "TORIC_ELCHAR_STATC",
+      "TORIC_ELMASS_G",
+      "TORIC_PTMASS_G",
+      "ibw_surface",
+      "np",
+      "toric_ibw_eld_surface",
+      "toric_tbroic_x0"
+    ]
+  },
+  "audit_native_shorted_iezvac_20261119": {
+    "source": "benchmarks/hd28_hd07_independent_2p5d/audit_native_shorted_iezvac_20261119.py",
+    "sha256": "b56bfbe83166db1925f67e31f38eccb4b11ee9d243cd2d69b6dd03ee5cbd9c9e",
+    "symbols": [
+      "IndependentAnalyticHotProvider",
+      "ratio"
+    ]
+  },
+  "independent_analytic_input": {
+    "source": "benchmarks/hd28_hd07_independent_2p5d/independent_analytic_input.py",
+    "sha256": "8801b950ad91951cb912feeaef69e4d4c7cc200b90431a84552ac207f88aaa6e",
+    "symbols": [
+      "ASSIGNMENT",
+      "AnalyticCaseInput",
+      "Any",
+      "Path",
+      "TORIC_LIGHT_SPEED_M_S",
+      "TWO_PI",
+      "_parse_value",
+      "asdict",
+      "dataclass",
+      "hashlib",
+      "math",
+      "np",
+      "parse_simple_namelist",
+      "re",
+      "sha256"
+    ]
+  },
+  "separate_test1_core_quadrature_terms": {
+    "source": "benchmarks/hd28_hd07_independent_2p5d/separate_test1_core_quadrature_terms.py",
+    "sha256": "5521ee2e7742fe8b98d50c002f997399577f30f18583e587eb063182dea7ddf6",
+    "symbols": [
+      "hermite",
+      "np"
+    ]
+  },
+  "audit_toric_corote_physical_curl_20261111": {
+    "source": "benchmarks/hd28_hd07_independent_2p5d/audit_toric_corote_physical_curl_20261111.py",
+    "sha256": "898746046e7624a8bc09f252cf78e85a61dee857bf892126e4fefe088376631b",
+    "symbols": [
+      "IndependentAnalyticHotProvider",
+      "cylindrical_field_and_curl",
+      "math",
+      "np"
+    ]
+  },
+  "resolve_test1_toric_core_rows": {
+    "source": "benchmarks/hd28_hd07_independent_2p5d/resolve_test1_toric_core_rows.py",
+    "sha256": "3f647f0894aebb3127bfce0f396f5f2f13610fc9746a461aaf5ffefc17c9850b",
+    "symbols": [
+      "WIDTH"
+    ]
+  },
+  "test1_equilibrium_magnetic_field": {
+    "source": "benchmarks/hd28_hd07_independent_2p5d/test1_equilibrium_magnetic_field.py",
+    "sha256": "e9ca4bbae6e65f08dc18d1171f4182059a729c9bdd45bfc4933ca3936660c5d2",
+    "symbols": [
+      "ShapedFluxMetric",
+      "Test1MagneticField",
+      "ch",
+      "equilibrium_profile",
+      "np",
+      "scalar"
+    ]
+  },
+  "test1_physical_curl_blocks": {
+    "source": "benchmarks/hd28_hd07_independent_2p5d/test1_physical_curl_blocks.py",
+    "sha256": "38690b6249a878815cb9aab1e96accfe6c115c2d8440f3f08dc4851fe27cc54d",
+    "symbols": [
+      "curl_blocks",
+      "np"
+    ]
+  },
+  "test1_shaped_flux_metric": {
+    "source": "benchmarks/hd28_hd07_independent_2p5d/test1_shaped_flux_metric.py",
+    "sha256": "4df81d596dde7cdf3a58077424ef5f2af8811d7be96ec57fef25def0043e52b7",
+    "symbols": [
+      "ShapedFluxMetric",
+      "ch",
+      "fitted_series",
+      "np",
+      "read_equilibrium",
+      "scalar"
+    ]
+  }
+}

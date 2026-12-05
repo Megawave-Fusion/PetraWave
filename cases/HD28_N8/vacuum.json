@@ -1,0 +1,16 @@
+{
+  "radial_degree": 2,
+  "angular_quadrature": 256,
+  "radial_factor": 32,
+  "first_cell_fractional_cuts": [
+    0.00390625,
+    0.0078125,
+    0.015625,
+    0.03125,
+    0.0625,
+    0.125,
+    0.5
+  ],
+  "inner_only_antenna_band": true,
+  "jpw_volume": true
+}

@@ -1,0 +1,9 @@
+{
+  "case": "HD07_N12",
+  "source": "p1238_HD07_N12_native272_q6_full_disk_v1",
+  "port_W": 0.6000866090034982,
+  "reactive_var": 12.38651393714294,
+  "input_A": 1,
+  "production_rows": 1.8452193019158438e-11,
+  "production_closure": 6.133642161884612e-11
+}
