@@ -21,10 +21,10 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("case",choices=("HD28_N8","HD07_N12","TEST1"))
     args=p.parse_args()
-    folder=Path(__file__).resolve().parent/"cases"/args.case
+    folder=Path(__file__).resolve().parents[1]/"benchmarks"/args.case
     test=args.case=="TEST1"
-    doc=json.loads((folder/("audit.json" if test else "comparison.json")).read_text("utf-8"))
-    with np.load(folder/("power.npz" if test else "maps.npz"),allow_pickle=False) as z:
+    doc=json.loads((folder/"checks"/"power.json").read_text("utf-8"))
+    with np.load(folder/"data"/"power.npz",allow_pickle=False) as z:
         if test:
             names=doc["channels"]
             cmp=doc["pairs"]["PetraM_vs_refined_TORIC"]

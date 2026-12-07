@@ -17,7 +17,7 @@ python validate.py HD28_N8 ../result-HD28 --power ../result-HD28/power.npz
 python plot.py HD28_N8 ../result-HD28 --samples
 ```
 
-另两例的标识为 `HD07_N12` 和 `TEST1`。换例时也应换输出目录。若要从物理输入重新装配，按[完整运行手册](../README_zh.md)运行 `rebuild.py`。[正式运行包](https://github.com/Megawave-Fusion/petram-toric-2p5d-benchmarks/releases/tag/v2026.12.04)
+另两例的标识为 `HD07_N12` 和 `TEST1`。换例时也应换输出目录。若要从物理输入重新装配，按[完整运行手册](manual.md)运行 `rebuild.py`。[正式运行包](https://github.com/Megawave-Fusion/petram-toric-2p5d-benchmarks/releases/tag/v2026.12.04)
 
 ## 从已保存的电场重算一个壳层
 
@@ -28,13 +28,13 @@ python observe.py HD28_N8 ../result-HD28 --shell 110
 python validate.py HD28_N8 ../result-HD28 --power ../result-HD28/power_shell_110.npz
 ```
 
-若从封存电场起步，可在下节恢复出的 `acceptance/HD28_N8`、`acceptance/HD07_N12` 或 `acceptance/TEST1_offline` 中取 `electric.npz` 与 `solve.json`，复制到新的结果目录再执行上述命令。[三例抽查记录](../comparison/cases)
+若从封存电场起步，可在下节恢复出的 `acceptance/HD28_N8`、`acceptance/HD07_N12` 或 `acceptance/TEST1_offline` 中取 `electric.npz` 与 `solve.json`，复制到新的结果目录再执行上述命令。[三例抽查记录](../benchmarks)
 
 也可从 Git 仓库根目录调用复核脚本。下面假定独立运行包解压为当前目录下的 `PetraM_2p5D`，已恢复的工作区名为 `PetraM2.5d`，且已激活前述环境。第一个命令将结果写入新目录，第二个命令在临时目录里从物理输入重建一个环并输出逐数组的范数差。
 
 ```bash
-python comparison/replay_observations.py HD28_N8 ../review-HD28 --shell 110 --package PetraM_2p5D --acceptance PetraM2.5d/acceptance
-python comparison/check_cell.py HD28_N8 --package PetraM_2p5D --bundle 'assets/PetraM_2p5D_三算例独立复现包.zip'
+python tools/replay.py HD28_N8 ../review-HD28 --shell 110 --package PetraM_2p5D --acceptance PetraM2.5d/acceptance
+python tools/check_cell.py HD28_N8 --package PetraM_2p5D --bundle 'assets/PetraM_2p5D_三算例独立复现包.zip'
 ```
 
 ## 恢复开发工作区的封存版本
@@ -47,10 +47,10 @@ gh release download v2026.12.07 -R Megawave-Fusion/petram-toric-2p5d-benchmarks 
 python3 assets/restore_workspace.py assets PetraM2.5d
 ```
 
-[开发工作区发布包](https://github.com/Megawave-Fusion/petram-toric-2p5d-benchmarks/releases/tag/v2026.12.07) · [原始快照范围](备份与恢复说明.md) · [封存清单](全目录.sha256)
+[开发工作区发布包](https://github.com/Megawave-Fusion/petram-toric-2p5d-benchmarks/releases/tag/v2026.12.07) · [原始快照范围](archive/backup.md) · [封存清单](archive/inventory.sha256)
 
 ## 查阅后续工作台账
 
 [研究方法补件](https://github.com/Megawave-Fusion/petram-toric-2p5d-benchmarks/releases/tag/v2026.12.07-review)中的 `petram-methods.zip` 保存更新后的主台账、51 个历史实验目录的索引、两份按原求解记录哈希找回的 p1238 驱动、历史 HTML 生成脚本和后处理入口。下载后可用随附的 `SHA256SUMS` 核对 ZIP；包内也有逐文件校验清单。历史记录中的盘符和父阶段路径指向当时工作区。旧试验的全部中间矩阵未纳入这个补件。
 
-日常复核论文请直接使用[仓库中的数据和功率程序](../comparison/README.md)。
+日常复核论文请直接使用[仓库中的数据和功率程序](../benchmarks/README.md)。

@@ -1,113 +1,113 @@
 {
-  "comparison/cases/HD28_N8/comparison.json": {
+  "benchmarks/HD28_N8/checks/power.json": {
     "source": "benchmarks/hd28_hd07_independent_2p5d/results/p1238_HD28_N8_native223_outer24_q6_spatial_maps_P5632_v1/comparison.json",
     "sha256": "b14540c9cab3e6e0221f4351a4933e7adfa4f62f131d09828936c1847f0b39df"
   },
-  "comparison/cases/HD28_N8/maps.npz": {
+  "benchmarks/HD28_N8/data/power.npz": {
     "source": "benchmarks/hd28_hd07_independent_2p5d/results/p1238_HD28_N8_native223_outer24_q6_spatial_maps_P5632_v1/maps.npz",
     "sha256": "821fa79f647d148f9d49ba2e2e1c7ebc1a6da5ceae76644d97887a886886ba6f"
   },
-  "comparison/cases/HD28_N8/assessment.json": {
+  "benchmarks/HD28_N8/checks/summary.json": {
     "source": "benchmarks/hd28_hd07_independent_2p5d/results/p1243_HD28_N8_fixed_current_223_vs5632_acceptance_v1/assessment.json",
     "sha256": "cf7e4f8411076a410bd1f60f8f18d4b45cc7f80dd2d178341cf750e7a1f06bf2"
   },
-  "comparison/cases/HD28_N8/field-comparison.json": {
+  "benchmarks/HD28_N8/checks/field.json": {
     "source": "benchmarks/hd28_hd07_independent_2p5d/results/p1238_HD28_N8_native223_outer24_q6_vs5632_v1/comparison.json",
     "sha256": "d345ab98b6b2c3308ffc8f32cae1d89e06b230886e943b8ced60c222c2e4b000"
   },
-  "comparison/cases/HD28_N8/field.png": {
+  "benchmarks/HD28_N8/figures/field.png": {
     "source": "benchmarks/hd28_hd07_independent_2p5d/results/p1238_HD28_N8_native223_outer24_q6_vs5632_v1/disk_fields.png",
     "sha256": "c0473b4810f5f49c942657bacbf87f27590fcc8837a9d1dca5436c503a3a3999"
   },
-  "comparison/cases/HD28_N8/power.png": {
+  "benchmarks/HD28_N8/figures/power.png": {
     "source": "benchmarks/hd28_hd07_independent_2p5d/results/p1238_HD28_N8_native223_outer24_q6_spatial_maps_P5632_v1/channel_power_comparison.png",
     "sha256": "7da7298efe185f35c31569e47730a988a6347b890a2f19f82c69476b6fd518fd"
   },
-  "comparison/cases/HD28_N8/replay/cell_comparison.json": {
+  "benchmarks/HD28_N8/checks/cell.json": {
     "source": "复核记录/HD28_N8/cell_comparison.json",
     "sha256": "a673b092f44bdfa719951efc50b234f9e089d7744bb2227cbfa1742deddcca55"
   },
-  "comparison/cases/HD28_N8/replay/shell_validation.json": {
+  "benchmarks/HD28_N8/checks/shell.json": {
     "source": "复核记录/HD28_N8/shell_validation.json",
     "sha256": "e8c2232f0f17c504c969f38584eb3a699a5749ba1da777949100e066b7dfe138"
   },
-  "comparison/cases/HD28_N8/replay/full_validation.json": {
+  "benchmarks/HD28_N8/checks/observations.json": {
     "source": "复核记录/HD28_N8/full_validation.json",
     "sha256": "925dc2e7d815f2aec8c91dac62265e059674c7b5de18fcf45f8f895ecadbba5d"
   },
-  "comparison/cases/HD07_N12/comparison.json": {
+  "benchmarks/HD07_N12/checks/power.json": {
     "source": "benchmarks/hd28_hd07_independent_2p5d/results/p1254_HD07_N12_native272_vs_first11_spatial_work_v1/comparison.json",
     "sha256": "ae6190d8e4cd7f098519cf6acd4695db2b11f07739a38da59c2ddb5a9bcf24e1"
   },
-  "comparison/cases/HD07_N12/maps.npz": {
+  "benchmarks/HD07_N12/data/power.npz": {
     "source": "benchmarks/hd28_hd07_independent_2p5d/results/p1254_HD07_N12_native272_vs_first11_spatial_work_v1/maps.npz",
     "sha256": "4215b2fb48b57e81c92efcc8e06a852a87aecc283e3f558ffeb4b2913312002e"
   },
-  "comparison/cases/HD07_N12/assessment.json": {
+  "benchmarks/HD07_N12/checks/summary.json": {
     "source": "benchmarks/hd28_hd07_independent_2p5d/results/p1254_HD07_N12_fixed_current_resolved_vacuum_acceptance_v1/assessment.json",
     "sha256": "285bab1514e08ff0445472d4268314c9f9d489183a4e44fb74ef5e5bbe557ad2"
   },
-  "comparison/cases/HD07_N12/field-comparison.json": {
+  "benchmarks/HD07_N12/checks/field.json": {
     "source": "benchmarks/hd28_hd07_independent_2p5d/results/p1254_HD07_N12_native272_vs_first11_free_v1/comparison.json",
     "sha256": "dba3712601300446a21ff583dfc85d46b56225f94c56ba7fe5bc334265ea0fbb"
   },
-  "comparison/cases/HD07_N12/field.png": {
+  "benchmarks/HD07_N12/figures/field.png": {
     "source": "benchmarks/hd28_hd07_independent_2p5d/results/p1254_HD07_N12_native272_vs_first11_free_v1/disk_fields.png",
     "sha256": "65b8a30689c1d2ac37a0c7d3e97aaae68009dcb768a13caff10890c3834d978a"
   },
-  "comparison/cases/HD07_N12/power.png": {
+  "benchmarks/HD07_N12/figures/power.png": {
     "source": "benchmarks/hd28_hd07_independent_2p5d/results/p1254_HD07_N12_native272_vs_first11_spatial_work_v1/channel_power_comparison.png",
     "sha256": "087cd17ca75ffc843242bc6c06b8fa5cd781aee68f6a34f283be54908c312444"
   },
-  "comparison/cases/HD07_N12/replay/cell_comparison.json": {
+  "benchmarks/HD07_N12/checks/cell.json": {
     "source": "复核记录/HD07_N12/cell_comparison.json",
     "sha256": "af148d02c9606c262319e768df85f1541aab94ab4bb968ae780d8c04f928e2b6"
   },
-  "comparison/cases/HD07_N12/replay/shell_validation.json": {
+  "benchmarks/HD07_N12/checks/shell.json": {
     "source": "复核记录/HD07_N12/shell_validation.json",
     "sha256": "f29de52c58cfa2fc9efae7f9c43ef53134ed8cfe05f5729a6c09ccb46cad760a"
   },
-  "comparison/cases/HD07_N12/replay/full_validation.json": {
+  "benchmarks/HD07_N12/checks/observations.json": {
     "source": "复核记录/HD07_N12/full_validation.json",
     "sha256": "4bc2978c420ad38c908cf774589ced90dae099c18cce37286e34f6058fb03856"
   },
-  "comparison/cases/TEST1/audit.json": {
+  "benchmarks/TEST1/checks/power.json": {
     "source": "benchmarks/hd28_hd07_independent_2p5d/results/test1_aug19314_refined_vacuum_fixed_current_species_20261204_v1/audit.json",
     "sha256": "a0263a23aa86c5f4787f61ee867482a074f0bf1af43d112d563fce5bec9100e3"
   },
-  "comparison/cases/TEST1/power.npz": {
+  "benchmarks/TEST1/data/power.npz": {
     "source": "benchmarks/hd28_hd07_independent_2p5d/results/test1_aug19314_refined_vacuum_fixed_current_species_20261204_v1/power.npz",
     "sha256": "225bce4718907db05368a3f02253e00390b9f4549d64fa5b624b2a4ef0b2a9c0"
   },
-  "comparison/cases/TEST1/field-comparison.json": {
+  "benchmarks/TEST1/checks/field.json": {
     "source": "benchmarks/hd28_hd07_independent_2p5d/results/test1_aug19314_nt128_dyadic24_sheet_in8_out0_edge8_graded_local_edge_width_balanced_20261204_v1_vs_native_factored_axis/audit.json",
     "sha256": "dafb7adf85fb4f156462e766a0973cc0a03fc26977565e68745f6385752953fa"
   },
-  "comparison/cases/TEST1/field.png": {
+  "benchmarks/TEST1/figures/field.png": {
     "source": "reports/三算例交付_20261204/test1_field.png",
     "sha256": "bafbc57b6952005aedc779cdd5ab2d263b4bca4ce57e14d64b59a556280c2880"
   },
-  "comparison/cases/TEST1/power.png": {
+  "benchmarks/TEST1/figures/power.png": {
     "source": "reports/三算例交付_20261204/test1_species.png",
     "sha256": "4ee2436236621d96b359cab4d947773d5489841aa7acfbabc377238206147b2c"
   },
-  "comparison/cases/TEST1/replay/cell_comparison.json": {
+  "benchmarks/TEST1/checks/cell.json": {
     "source": "复核记录/TEST1/cell_comparison.json",
     "sha256": "598acb0f29d77a441a786dec8fe557d1ffe40f5d2612170e97502fb0f13176cb"
   },
-  "comparison/cases/TEST1/replay/shell_validation.json": {
+  "benchmarks/TEST1/checks/shell.json": {
     "source": "复核记录/TEST1/shell_validation.json",
     "sha256": "c9b349f63923bb3ae0230b58e5b8d7c5cb62abe7dfc357e0a54fbff0cefff744"
   },
-  "comparison/cases/TEST1/replay/full_validation.json": {
+  "benchmarks/TEST1/checks/observations.json": {
     "source": "复核记录/TEST1/full_validation.json",
     "sha256": "3368191203228f0b9a3b0988fd2431b68339ec0488ca987cd7795b85bdd79dec"
   },
-  "comparison/cases/TEST1/D2_cumulative.png": {
+  "benchmarks/TEST1/figures/deuterium.png": {
     "source": "benchmarks/hd28_hd07_independent_2p5d/results/test1_aug19314_refined_vacuum_fixed_current_species_20261204_v1_D2_check/D2_cumulative.png",
     "sha256": "945e53c7488ba6be4eabfb83f4ef31cf1f9ddae00389dd0726938a6546be90df"
   },
-  "comparison/cases/TEST1/D2-audit.json": {
+  "benchmarks/TEST1/checks/deuterium.json": {
     "source": "benchmarks/hd28_hd07_independent_2p5d/results/test1_aug19314_refined_vacuum_fixed_current_species_20261204_v1_D2_check/audit.json",
     "sha256": "3aa6f47c5522407d3d969ad0916a4d8ef1ca30103389e303243aa8dbb186de08"
   }

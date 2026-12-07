@@ -1,5 +1,7 @@
 # Petra-M 2.5D 三算例独立复现包
 
+以下命令从解压后的 `PetraM_2p5D` 目录执行。首次使用请先[下载和还原运行包](run.md)。
+
 本包复现 2026 年 12 月 4 日三算例学术报告的 **Petra-M 侧**。HD28-N8、HD07-N12 和 AUG TEST1 都从规定的天线电流求复电场。首次运行者只需本包和一台具备 Python 3.12 的 Linux x86_64 工作站。Windows 可用 Ubuntu 24.04 的 WSL2。物理输入、网格选取、源项和边界装配代码、生产矩阵、数值库安装包及验收基准均随包提供。
 
 | 算例标识 | 频率 | 环向模 | 极向模 | 等离子体与驱动 | 预期端口有功 |
@@ -85,8 +87,8 @@ PYTHON="$(command -v python)" bash isolated_rebuild.sh HD28_N8 ../scratch/HD28_N
 
 | 算例 | 端口有功 / W | 复系数相对 L² | 通道空间相对 L² 最大值 | 本次复跑图 |
 |---|---:|---:|---:|---|
-| HD28_N8 | 0.2401763292 | 2.57e-10 | 1.84e-10 | [电场](preview/HD28_N8/field.png) · [功率](preview/HD28_N8/power.png) |
-| HD07_N12 | 0.6000866087 | 2e-09 | 1.95e-08 | [电场](preview/HD07_N12/field.png) · [功率](preview/HD07_N12/power.png) |
-| TEST1 | 138435.0128 | 1.13e-15 | 1.2e-14 | [电场](preview/TEST1/field.png) · [功率](preview/TEST1/power.png) |
+| HD28_N8 | 0.2401763292 | 2.57e-10 | 1.84e-10 | [电场](../benchmarks/HD28_N8/figures/petram-field.png) · [功率](../benchmarks/HD28_N8/figures/petram-power.png) |
+| HD07_N12 | 0.6000866087 | 2e-09 | 1.95e-08 | [电场](../benchmarks/HD07_N12/figures/petram-field.png) · [功率](../benchmarks/HD07_N12/figures/petram-power.png) |
+| TEST1 | 138435.0128 | 1.13e-15 | 1.2e-14 | [电场](../benchmarks/TEST1/figures/petram-field.png) · [功率](../benchmarks/TEST1/figures/petram-power.png) |
 
 整包解压后的文件约占 20.5 GiB。Python 环境、运行输出及从零装配目录需另留空间。

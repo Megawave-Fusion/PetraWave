@@ -1,0 +1,10 @@
+# 文档
+
+| 想了解什么 | 从这里开始 |
+|---|---|
+| 两个程序算得有多接近？ | [学术报告 PDF](paper/report.pdf) · [Typst 稿件](paper/report.typ) |
+| 如何在自己的机器上运行？ | [下载并运行三例](run.md) · [完整运行手册](manual.md) |
+| 热模块实现了哪些方程？ | [代码与方程对照 HTML](physics/model.html) · [实现说明](physics/changes.md) |
+| 如何恢复以前的开发记录？ | [历史备份、台账与恢复范围](archive/README.md) |
+
+重排论文时从仓库根目录运行 `typst compile --root . docs/paper/report.typ benchmark.pdf`。稿件使用的七张图均来自仓库的三个算例目录。
