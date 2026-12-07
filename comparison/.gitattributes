@@ -1,0 +1,4 @@
+# Preserve the exact bytes of sealed observations on Windows and Linux.
+cases/**/*.json -text
+*.npz binary
+*.png binary

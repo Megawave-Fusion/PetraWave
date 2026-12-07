@@ -1,0 +1,30 @@
+{
+  "case": "HD28_N8",
+  "field_relative_L2": {
+    "coefficients": 2.5737486907946104e-10,
+    "core_coefficients": 1.1655288361289236e-10,
+    "trace": 2.5886373287596926e-10
+  },
+  "port_relative_error": 9.89053283717567e-12,
+  "reactive_relative_error": 5.45785638905727e-13,
+  "relative_equation_residual": 4.91223463788602e-16,
+  "condensed_power_gap": 2.2755541916920363e-11,
+  "observed_shells": [
+    110
+  ],
+  "channel_relative_L2": {
+    "zero_order": 5.158032556331864e-10,
+    "flr": 6.472623800614477e-10,
+    "ttmp": 2.6444225109790433e-10,
+    "mixed_electron": 8.032085643206917e-10,
+    "total": 5.371623075472346e-10
+  },
+  "channel_absolute_weighted_L2": {
+    "zero_order": 1.1116114471080039e-12,
+    "flr": 1.4852066511400829e-12,
+    "ttmp": 1.478332795519829e-13,
+    "mixed_electron": 1.4969262206468928e-13,
+    "total": 2.088950200756062e-12
+  },
+  "pass": true
+}

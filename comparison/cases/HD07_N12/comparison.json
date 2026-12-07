@@ -1,0 +1,52 @@
+{
+  "case": "HD07_N12",
+  "petram_manifest": "21b42f2b10689e48f72b8d23de95df5632ebc68ff94a9da4229beb721b3ed95e",
+  "toric_manifest": "27831e02d4ce5d17e6e3644feb0e7ca1daf46284ded43d1f31fd606247610be4",
+  "channels": {
+    "zero_order": {
+      "spatial_relative_L2": 0.00343076812614146,
+      "petram_W_per_A2": 0.6017256630928444,
+      "toric_W_per_A2": 0.6026336104736535,
+      "fraction_squared_error_after_removing_ring_mean": 0.9486093426226528,
+      "toric_integral_over_unsigned_work": 0.9992292911407796
+    },
+    "flr": {
+      "spatial_relative_L2": 0.009594271006001876,
+      "petram_W_per_A2": 5.815690165539849e-18,
+      "toric_W_per_A2": 6.4169953897360905e-15,
+      "fraction_squared_error_after_removing_ring_mean": 1.0000000000000002,
+      "toric_integral_over_unsigned_work": 2.229136436375601e-14
+    },
+    "ttmp": {
+      "spatial_relative_L2": 0.005673763472137218,
+      "petram_W_per_A2": 0.001481199381641644,
+      "toric_W_per_A2": 0.0014818974187569992,
+      "fraction_squared_error_after_removing_ring_mean": 0.9999858196298617,
+      "toric_integral_over_unsigned_work": 0.13046203200870055
+    },
+    "mixed_electron": {
+      "spatial_relative_L2": 0.007337329351452158,
+      "petram_W_per_A2": -0.0031202532458111556,
+      "toric_W_per_A2": -0.003124052162045277,
+      "fraction_squared_error_after_removing_ring_mean": 0.999822163632331,
+      "toric_integral_over_unsigned_work": -0.0832197130086218
+    },
+    "total": {
+      "spatial_relative_L2": 0.006964933296356924,
+      "petram_W_per_A2": 0.6000866092286747,
+      "toric_W_per_A2": 0.6009914557303716,
+      "fraction_squared_error_after_removing_ring_mean": 0.9934598910742392,
+      "toric_integral_over_unsigned_work": 0.6884165792798915
+    }
+  },
+  "maximum_relative_bin_volume_errors": [
+    3.773648060700907e-13,
+    9.747841200891116e-09
+  ],
+  "radial_shells": 273,
+  "angles": 256,
+  "shell_definition": "native solution radial elements",
+  "definition": "Fixed current. Signed weak work including cross terms, conservatively averaged over each common shell.",
+  "native_observation_shells": 273,
+  "omitted_native_internal_faces": []
+}

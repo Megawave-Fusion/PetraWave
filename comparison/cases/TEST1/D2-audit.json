@@ -1,0 +1,173 @@
+{
+  "source_kA": 1.0,
+  "cold_D2_B_T": 2.0005908203233282,
+  "regions": {
+    "4": {
+      "first_axis_shell": {
+        "fraction_of_squared_map_error": 0.27804138938998946,
+        "relative_L2_within_region": 0.00039649257906481907,
+        "PetraM": {
+          "net_W": 1029.2435941538597,
+          "net_fraction": 0.040107565473455085,
+          "absolute_bin_fraction": 0.039995088901805545
+        },
+        "TORIC": {
+          "net_W": 1029.59122289718,
+          "net_fraction": 0.04009375742110481,
+          "absolute_bin_fraction": 0.039981028953817055
+        },
+        "PetraM_minus_TORIC_W": -0.34762874332022875
+      },
+      "within_1pct_B": {
+        "fraction_of_squared_map_error": 0.3961312090130714,
+        "relative_L2_within_region": 0.003230824362155327,
+        "PetraM": {
+          "net_W": 10739.266132997916,
+          "net_fraction": 0.41848773411135204,
+          "absolute_bin_fraction": 0.41736669378535546
+        },
+        "TORIC": {
+          "net_W": 10746.243582443803,
+          "net_fraction": 0.418474122351404,
+          "absolute_bin_fraction": 0.41735015348811605
+        },
+        "PetraM_minus_TORIC_W": -6.977449445887032
+      },
+      "between_1_and_2pct_B": {
+        "fraction_of_squared_map_error": 0.2166084245746511,
+        "relative_L2_within_region": 0.00315041606324117,
+        "PetraM": {
+          "net_W": 7355.597578283976,
+          "net_fraction": 0.28663293426659014,
+          "absolute_bin_fraction": 0.28601227639995896
+        },
+        "TORIC": {
+          "net_W": 7358.193347117128,
+          "net_fraction": 0.2865385917789271,
+          "absolute_bin_fraction": 0.28591613905508123
+        },
+        "PetraM_minus_TORIC_W": -2.595768833151851
+      },
+      "remaining": {
+        "fraction_of_squared_map_error": 0.10921897702228803,
+        "relative_L2_within_region": 0.003187362883723717,
+        "PetraM": {
+          "net_W": 6537.973701078026,
+          "net_fraction": 0.25477176614860264,
+          "absolute_bin_fraction": 0.2566259409128799
+        },
+        "TORIC": {
+          "net_W": 6545.561118344853,
+          "net_fraction": 0.2548935284485639,
+          "absolute_bin_fraction": 0.25675267850298567
+        },
+        "PetraM_minus_TORIC_W": -7.587417266826378
+      }
+    },
+    "8": {
+      "first_axis_shell": {
+        "fraction_of_squared_map_error": 0.27804138938998946,
+        "relative_L2_within_region": 0.00039649257906481907,
+        "PetraM": {
+          "net_W": 1029.2435941538597,
+          "net_fraction": 0.040107565473455085,
+          "absolute_bin_fraction": 0.039995088901805545
+        },
+        "TORIC": {
+          "net_W": 1029.59122289718,
+          "net_fraction": 0.04009375742110481,
+          "absolute_bin_fraction": 0.039981028953817055
+        },
+        "PetraM_minus_TORIC_W": -0.34762874332022875
+      },
+      "within_1pct_B": {
+        "fraction_of_squared_map_error": 0.39713509728999935,
+        "relative_L2_within_region": 0.003232319396523926,
+        "PetraM": {
+          "net_W": 10760.763600367765,
+          "net_fraction": 0.4193254474427219,
+          "absolute_bin_fraction": 0.4182020462169194
+        },
+        "TORIC": {
+          "net_W": 10767.744277943573,
+          "net_fraction": 0.4193113902404281,
+          "absolute_bin_fraction": 0.4181850559112437
+        },
+        "PetraM_minus_TORIC_W": -6.980677575807931
+      },
+      "between_1_and_2pct_B": {
+        "fraction_of_squared_map_error": 0.21579002753093957,
+        "relative_L2_within_region": 0.0031484509659549516,
+        "PetraM": {
+          "net_W": 7335.779358989549,
+          "net_fraction": 0.2858606578760123,
+          "absolute_bin_fraction": 0.2852324339966239
+        },
+        "TORIC": {
+          "net_W": 7338.390531255024,
+          "net_fraction": 0.28576744175572094,
+          "absolute_bin_fraction": 0.28513743113887585
+        },
+        "PetraM_minus_TORIC_W": -2.611172265475034
+      },
+      "remaining": {
+        "fraction_of_squared_map_error": 0.10903348578907167,
+        "relative_L2_within_region": 0.003185496603282255,
+        "PetraM": {
+          "net_W": 6536.294453002603,
+          "net_fraction": 0.2547063292078106,
+          "absolute_bin_fraction": 0.256570430884651
+        },
+        "TORIC": {
+          "net_W": 6543.863238707185,
+          "net_fraction": 0.25482741058274594,
+          "absolute_bin_fraction": 0.25669648399606343
+        },
+        "PetraM_minus_TORIC_W": -7.568785704581387
+      }
+    }
+  },
+  "same_field_probe_radii": [
+    0.013717,
+    0.27123,
+    0.61973
+  ],
+  "same_field_probe_channels": [
+    "H fundamental",
+    "D second harmonic",
+    "Electron FW",
+    "Electron IBW",
+    "Total",
+    "D fundamental",
+    "H second harmonic"
+  ],
+  "same_field_relative_L2": [
+    9.148105418976366e-08,
+    2.0226919372679885e-07,
+    3.9855043627040105e-07,
+    7.187751522648924e-06,
+    1.152718791537565e-07,
+    null,
+    null
+  ],
+  "same_field_absolute_L2": [
+    2.213221097543052e-07,
+    1.3976780360351562e-07,
+    1.776458674448659e-07,
+    7.573239087067464e-09,
+    3.5234671803295155e-07,
+    0.0,
+    0.0
+  ],
+  "parents": {
+    "test1_aug19314_refined_vacuum_fixed_current_species_20261204_v1": "7e7bdbfced8b5cf2ce6111f537d82c3cfd2958c17804ef50ad6f56aeb62b6c7e",
+    "test1_aug19314_nt128_dyadic22_23_24_exterior_comparison_20261204_v3_factored_axis": "e2116b606868ab611acefd2b2952da4889187c4e99786961da604df7cf3ea86e",
+    "test1_aug19314_nt128_dyadic24_sheet_in8_out0_edge8_graded_local_edge_width_balanced_20261204_v1": "0c0961d12a43b9a0a912b7912fb30066c8a5a38b76848b8884fa5a0726724096",
+    "test1_aug19314_resonance_input_audit_20261127_v1": "b2374e01efb6cfcab413f416d0daa8312878dd436401fa6c753d6e42d1bbc2b4"
+  },
+  "code": {
+    "audit_test1_refined_vacuum_deposition.py": "3cf1a8208aa273ec87022c30b0ea4c1e3919abcfab813dc4ad69e7b990b210c8",
+    "audit_test1_d2_resonant_power_share.py": "34c1aee04afbfccab40eac2abfc24644c8c01d3a49e6783cc8a760388ca3f195"
+  },
+  "scope": "Differences of signed cell integrals. Detuning masks use fractions of physical cell volume."
+}

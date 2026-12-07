@@ -1,0 +1,117 @@
+{
+  "case": "TEST1",
+  "cell": 0,
+  "arrays": {
+    "elements/000.npz": {
+      "curl": {
+        "difference_norm": 0.0,
+        "reference_norm": 1411.0571712650906,
+        "relative": 0.0
+      },
+      "zero_order": {
+        "difference_norm": 0.0,
+        "reference_norm": 8.232961394021581,
+        "relative": 0.0
+      },
+      "flr": {
+        "difference_norm": 0.0,
+        "reference_norm": 393.9686721217889,
+        "relative": 0.0
+      },
+      "ttmp": {
+        "difference_norm": 0.0,
+        "reference_norm": 56.84728324079007,
+        "relative": 0.0
+      },
+      "mixed_electron": {
+        "difference_norm": 0.0,
+        "reference_norm": 6.852416110528434,
+        "relative": 0.0
+      }
+    },
+    "elements/000_map.npz": {
+      "ix": {
+        "identical": true
+      },
+      "data": {
+        "difference_norm": 0.0,
+        "reference_norm": 19.28730152198591,
+        "relative": 0.0
+      },
+      "indices": {
+        "identical": true
+      },
+      "indptr": {
+        "identical": true
+      },
+      "shape": {
+        "identical": true
+      }
+    },
+    "core_operator.npz": {
+      "rows": {
+        "difference_norm": 0.0,
+        "reference_norm": 3313.1940089563404,
+        "relative": 0.0
+      },
+      "grid": {
+        "difference_norm": 0.0,
+        "reference_norm": 0.011237831049471472,
+        "relative": 0.0
+      },
+      "edge": {
+        "difference_norm": 0.0,
+        "reference_norm": 169.05364500127143,
+        "relative": 0.0
+      },
+      "trace": {
+        "difference_norm": 0.0,
+        "reference_norm": 129818.80232462478,
+        "relative": 0.0
+      },
+      "natural": {
+        "difference_norm": 0.0,
+        "reference_norm": 2877.2201229736384,
+        "relative": 0.0
+      },
+      "matrix": {
+        "difference_norm": 0.0,
+        "reference_norm": 1280.7165161295793,
+        "relative": 0.0
+      },
+      "gains": {
+        "difference_norm": 0.0,
+        "reference_norm": 6628727971025.339,
+        "relative": 0.0
+      }
+    },
+    "domain.npz": {
+      "rhs": {
+        "difference_norm": 0.0,
+        "reference_norm": 0.06751538151725288,
+        "relative": 0.0
+      },
+      "sheet_ids": {
+        "identical": true
+      },
+      "npla": {
+        "identical": true
+      },
+      "plasma_knots": {
+        "difference_norm": 0.0,
+        "reference_norm": 8.33183237891136,
+        "relative": 0.0
+      },
+      "vacuum_knots": {
+        "difference_norm": 0.0,
+        "reference_norm": 5.828181452236327,
+        "relative": 0.0
+      },
+      "radial_abscissae": {
+        "difference_norm": 0.0,
+        "reference_norm": 1.2649110640673518,
+        "relative": 0.0
+      }
+    }
+  }
+}

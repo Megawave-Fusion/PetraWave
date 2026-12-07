@@ -1,0 +1,52 @@
+{
+  "case": "HD28_N8",
+  "petram_manifest": "80bee60135fe9dea84833cb7483809abd63c3842c5637e0cd10d9989a84501ca",
+  "toric_manifest": "8678346a4c976e31da96ec6aaf29410d8cd89d2719ff2b6e9681599b91f9519f",
+  "channels": {
+    "zero_order": {
+      "spatial_relative_L2": 0.0025013118294079134,
+      "petram_W_per_A2": 0.19995757012225146,
+      "toric_W_per_A2": 0.1999822057048624,
+      "fraction_squared_error_after_removing_ring_mean": 0.9573691242519089,
+      "toric_integral_over_unsigned_work": 0.769477953859017
+    },
+    "flr": {
+      "spatial_relative_L2": 0.001492355980721815,
+      "petram_W_per_A2": 0.04070401051688652,
+      "toric_W_per_A2": 0.040686661348530724,
+      "fraction_squared_error_after_removing_ring_mean": 0.9982637560207186,
+      "toric_integral_over_unsigned_work": 0.0930272729035956
+    },
+    "ttmp": {
+      "spatial_relative_L2": 0.0009188342563661073,
+      "petram_W_per_A2": 0.00393345035034896,
+      "toric_W_per_A2": 0.003933790162113528,
+      "fraction_squared_error_after_removing_ring_mean": 0.9995867671180155,
+      "toric_integral_over_unsigned_work": 0.11422794080152276
+    },
+    "mixed_electron": {
+      "spatial_relative_L2": 0.004876716874483822,
+      "petram_W_per_A2": -0.0044187017670976585,
+      "toric_W_per_A2": -0.004419091999437078,
+      "fraction_squared_error_after_removing_ring_mean": 0.9999912178517114,
+      "toric_integral_over_unsigned_work": -0.1485372240399155
+    },
+    "total": {
+      "spatial_relative_L2": 0.001561418076834083,
+      "petram_W_per_A2": 0.24017632922238932,
+      "toric_W_per_A2": 0.24018356521606948,
+      "fraction_squared_error_after_removing_ring_mean": 0.9814661856030444,
+      "toric_integral_over_unsigned_work": 0.38617011579962524
+    }
+  },
+  "maximum_relative_bin_volume_errors": [
+    5.10702591327572e-14,
+    2.4370963025432957e-09
+  ],
+  "radial_shells": 224,
+  "angles": 256,
+  "shell_definition": "native solution radial elements",
+  "definition": "Fixed current. Signed weak work including cross terms, conservatively averaged over each common shell.",
+  "native_observation_shells": 224,
+  "omitted_native_internal_faces": []
+}

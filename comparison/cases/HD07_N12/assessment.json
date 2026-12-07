@@ -1,0 +1,123 @@
+{
+  "case": "HD07_N12",
+  "threshold": 0.03,
+  "physical_relative_errors": {
+    "E": 0.0062373504563741555,
+    "radial_derivative": 0.00813187899447236,
+    "active": 0.0015068333170078496,
+    "reactive": 5.592100266937905e-05,
+    "sheet_field": 0.000635335783638821,
+    "active_sheet_spectrum": 0.0014590530966233407,
+    "reactive_sheet_spectrum": 0.00029168290765759213,
+    "zero_order_spatial": 0.00343076812614146,
+    "zero_order_net": 0.0015066324961455768,
+    "flr_spatial": 0.009594271006001876,
+    "ttmp_spatial": 0.005673763472137218,
+    "ttmp_net": 0.0004710428039889081,
+    "mixed_electron_spatial": 0.007337329351452158,
+    "mixed_electron_net": 0.001216022024303931,
+    "total_spatial": 0.006964933296356924,
+    "total_net": 0.0015055896270559366
+  },
+  "native_controls": {
+    "native_original_free_rows": 1.8452193019158438e-11,
+    "native_original_work_balance": 6.133642161884612e-11,
+    "native_integrated_work_balance": 3.752400612455631e-10
+  },
+  "refinements": {
+    "native_228_to_272": {
+      "field": 2.0885981197727666e-05,
+      "slope": 0.00023152696183389288,
+      "ports": [
+        1.0270061112649387e-07,
+        1.371825320006792e-09
+      ],
+      "maps": [
+        7.154691654487858e-06,
+        4.4950745494162084e-05,
+        6.607436491142479e-06,
+        4.1471488723946136e-05,
+        3.064516939255807e-05
+      ],
+      "integral_work": [
+        1.0048459331279957e-07,
+        7.055503359332249e-08,
+        2.7520285239557296e-07,
+        1.0236416891906686e-07
+      ]
+    },
+    "toric_first_vacuum_4_to_11": {
+      "field": 0.0004768806259986832,
+      "slope": 0.0006237111394485304,
+      "maps": [
+        0.0003392949034718292,
+        0.0007454895759064206,
+        0.0004741621234197646,
+        0.0005995890511512157,
+        0.0005631212358248372
+      ],
+      "integral_work": [
+        0.0002819531495064087,
+        5.573241263157058e-05,
+        0.0002218378142695432,
+        0.00028170783406689104
+      ],
+      "ports": [
+        0.0002815402131952638,
+        4.727930034587047e-06
+      ]
+    },
+    "toric_outer_plasma_256_to_512": {
+      "field": 0.0028943818476683146,
+      "slope": 0.003750710789349672,
+      "maps": [
+        0.0016880692480872727,
+        0.004565204445379837,
+        0.0027020907081561508,
+        0.0034991977159699182,
+        0.0033276910306381602
+      ],
+      "integral_work": [
+        0.0009712028441678511,
+        0.00023999462221246937,
+        0.0006767416284407801,
+        0.0009709305218669195
+      ],
+      "ports": [
+        0.000976480695523807,
+        2.7931216649124124e-05
+      ]
+    }
+  },
+  "native_numerical_pass": true,
+  "physical_pass": true,
+  "stated_refinements_pass": true,
+  "passed": true,
+  "separate_toric_interface_budget_over_source": -7.150089303287464e-06,
+  "separate_toric_interface_budget_below_2e_8": false,
+  "manifests": {
+    "p1229_independent_physical_acceptance_3pct_20261125_v1": "e1212570251ceb175bf8c7018f7008cf95ea712081df4d500b8034f5f3985bf0",
+    "p1238_HD07_N12_native272_q6_full_disk_v1": "c35496968c620acaa1ceb0de2bb5c4f3d157a39f484f90ff17fefba2e9ec4003",
+    "p1238_HD07_N12_native272_q6_spatial_work_v1": "21b42f2b10689e48f72b8d23de95df5632ebc68ff94a9da4229beb721b3ed95e",
+    "p1254_HD07_N12_p2816_edge512_vacuum_first11_free_v1": "6d9266396e6ac27784f2861b29603980abd5e473b820d98741bd64f966a41a2c",
+    "p1254_HD07_N12_first11_free_original_channel_work_v1": "27831e02d4ce5d17e6e3644feb0e7ca1daf46284ded43d1f31fd606247610be4",
+    "p1254_HD07_N12_native272_vs_first11_spatial_work_v1": "db7983490dd4239de4afb4d168ba0ee94a9ce38e04644f4a1080bb06fefb946e",
+    "p1254_HD07_N12_native272_vs_first11_free_v1": "98a3f97d379da9a4c40d4d9628b294976033ae5d5136b0e33ed0e2b73cbe41a2",
+    "p1254_HD07_N12_resolved_vacuum_sheet_spectrum_v1": "993b6e337d38482f11d36337737c4bcd28235b318591934e07bc822bde7fa4f6",
+    "p1238_HD07_N12_native272_q6_from228_field_step_v1": "43ea3acf2eaef0ea4f1ae453d815f29724a8c35d7605413820e11466191a840a",
+    "p1238_HD07_N12_native272_q6_from228_work_step_v1": "9ff6595338e2a4f95c61623f283bb7250239ee48b547a1282bf96ef878d8e198",
+    "p1238_HD07_N12_native272_q6_spatial_maps_v1": "b18213478bc3b1722605365e64fbd42be121b88375089c875e7627b47303cdbc",
+    "p1234_HD07_N12_native228_q6_spatial_maps_v1": "8451318f8a81c698ab2e79ca53ba79fbfc2b10354eaffbae55591cce6dc7428a",
+    "p1254_HD07_N12_p2816_edge256_vacuum_first11_free_v1": "003e739984fc1cab86905bfdcd1564b9cd579129e4f550f31044c09730d08635",
+    "p1254_HD07_N12_p2816_edge512_vacuum_first4_free_v1": "169526b091864cfa5bc37db8226a48a9278ed1d24a3ca6fc92e18fb3f12c9b08",
+    "p1254_HD07_N12_free_vacuum_4_to_11_convergence_v1": "eecea116a68fdf64b1129c9a9b4fc650b522d16c0faf0169fa260cfce8cb27b5",
+    "p1254_HD07_N12_free_plasma_edge256_to512_first11_v1": "9e5395a8d111588acf3629e9502372b18719e8971a542bc37aa790dc9b6b633a",
+    "p1254_HD07_N12_native272_vs_first4_spatial_work_v1": "39cbf9bb74221ed370f5f5d42613986f077a447d67f1f78fd9b9d3308f9d8523",
+    "p1254_HD07_N12_vacuum_4_to11_spatial_refinement_v1": "25803623535a969e095a2eabed97e8992b40ce4393172142b9ba0fd0a4d0032b",
+    "p1254_HD07_N12_native272_vs_edge256_first11_spatial_work_v1": "57d10025c229e4b7b3ab05ae4e2ddb59112102ae100abfe90ee0d4df6b9f35c1",
+    "p1254_HD07_N12_plasma_edge256_to512_spatial_refinement_v1": "70f18ba4de85f92b811c3522dc15f9d018f10fb1b7a0279b69e0fa3750643f6c",
+    "p1254_HD07_N12_free_disk_two_interface_work_v1": "036a577849fd88649245720653824919e7c2d8f8f095e445220782d995ca31c4"
+  },
+  "code": "0825481b27e6eb34f9a49ba7ef94b60f3a3eaa9fc73d8d2b9d84899b5d2c8902",
+  "scope": "Independent fixed current at 127 plasma harmonics. HD07 ion FLR evaluated via its signed 2D work, with essentially vanishing net work. Plasma and vacuum refinement steps varied separately. The separate reference row-work diagnostic remains visible."
+}

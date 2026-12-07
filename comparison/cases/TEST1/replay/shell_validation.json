@@ -1,0 +1,34 @@
+{
+  "case": "TEST1",
+  "field_relative_L2": {
+    "plasma_raw": 1.130190551350288e-15,
+    "vacuum_raw": 1.4562838104999165e-15
+  },
+  "port_relative_error": 8.881784197001252e-16,
+  "reactive_relative_error": 0.0,
+  "relative_equation_residual": 6.597970268846197e-13,
+  "physical_volume_gap": 7.27551355036725e-06,
+  "gap_difference_from_accepted_run": 1.3778718834303594e-15,
+  "observed_shells": [
+    70
+  ],
+  "channel_relative_L2": {
+    "H_fundamental": 2.0014773689660536e-14,
+    "D_second": 2.789008987232815e-13,
+    "electron_FW": 1.8858941840972185e-14,
+    "electron_IBW": 8.81220625815975e-15,
+    "total": 2.549838901871498e-14,
+    "D_fundamental": 0.0,
+    "H_second": 0.0
+  },
+  "channel_absolute_weighted_L2": {
+    "H_fundamental": 8.293639746992777e-19,
+    "D_second": 3.663285759139835e-18,
+    "electron_FW": 5.790584106206749e-19,
+    "electron_IBW": 1.1170189680950086e-18,
+    "total": 4.179880345526631e-18,
+    "D_fundamental": 0.0,
+    "H_second": 0.0
+  },
+  "pass": true
+}

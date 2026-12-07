@@ -1,0 +1,155 @@
+{
+  "channels": [
+    "H fundamental",
+    "D second harmonic",
+    "Electron FW",
+    "Electron IBW",
+    "Total"
+  ],
+  "source_kA": 1.0,
+  "panels": 2075,
+  "parents": {
+    "test1_aug19314_nt128_dyadic22_23_24_exterior_comparison_20261204_v3_factored_axis": "e2116b606868ab611acefd2b2952da4889187c4e99786961da604df7cf3ea86e",
+    "test1_aug19314_nt128_dyadic22_23_24_exterior_comparison_20261204_v3_factored_axis_PetraM": "dff5bfe10524ae4fd1e0e92bab8b835c9d79cdc362d0ebdcc681a3b1d7405dc4",
+    "test1_aug19314_nt128_dyadic24_sheet_in8_out0_edge8_graded_local_edge_width_balanced_20261204_v1": "0c0961d12a43b9a0a912b7912fb30066c8a5a38b76848b8884fa5a0726724096",
+    "test1_aug19314_native_hermite_core_stock_factored_tangent_n1272_ann102_fixedvac528_nt128_vac32_dyadicfirst24_exterior_schur_20261204_v1": "b7b7a20686db4140f34df499a6f574951093d3de16ca07d0043e2239b9aff233",
+    "test1_aug19314_nt128_dyadic24_sheet_in8_out0_edge8_graded_local_edge_width_balanced_20261204_v1_vs_native_factored_axis": "16db573715cbca7ecfb38c383c79f81dbc161155bd09046a436e8f79dad2e7a3"
+  },
+  "quadrature_relative_L2": [
+    1.645756828969254e-05,
+    1.1059790381245731e-05,
+    6.0578654349812765e-06,
+    4.907466858654046e-06,
+    1.4943153651730837e-05
+  ],
+  "replay_parseval_MW": [
+    196647.99198936782,
+    13.998120759464117,
+    14.55116524412448,
+    13.670568367898854,
+    13.58970229377179,
+    13.556888841975917
+  ],
+  "probe_rho": [
+    0.013717,
+    0.27123,
+    0.61973
+  ],
+  "probe_neighbor_offset": 1e-08,
+  "probe_repeat_pass": true,
+  "probe_max_relative_changes": [
+    3.421057351409588e-16,
+    3.025700241037031e-16,
+    3.6139714098653593e-16,
+    1.2715266489362323e-15,
+    4.311935036642226e-16,
+    0.0,
+    0.0
+  ],
+  "unchanged_field_DOFs_checked": true,
+  "extra_channels": [
+    "D fundamental",
+    "H second harmonic"
+  ],
+  "extra_integral_differences_W": [
+    -1.3513058885271793e-65,
+    -2.0524234553019185e-39
+  ],
+  "pairs": {
+    "PetraM_vs_refined_TORIC": {
+      "spatial_relative_L2": [
+        0.0032934267042500024,
+        0.0007373772158951588,
+        0.0028715428484070897,
+        0.014565050699093769,
+        0.002052321808930695
+      ],
+      "first_ring_squared_error_fraction": [
+        2.105205673678659e-07,
+        0.2780413893899895,
+        0.008126633537845204,
+        0.0,
+        0.020677151960122608
+      ],
+      "own_integrated_MW": [
+        0.09156908921096343,
+        0.025662081006513765,
+        0.022057563478449792,
+        0.0017521296674305508,
+        0.14104086336335755
+      ],
+      "reference_integrated_MW": [
+        0.09161719943289039,
+        0.025679589270803004,
+        0.022076958286481815,
+        0.0017724902596552951,
+        0.14114623724983125
+      ],
+      "signed_integrated_relative_difference": [
+        -0.000525122162920888,
+        -0.0006817968973181765,
+        -0.0008785090672521756,
+        -0.01148699808861231,
+        -0.0007465582400696391
+      ]
+    },
+    "refined_vs_previous_TORIC": {
+      "spatial_relative_L2": [
+        0.00020722410030714946,
+        0.00013756853733841472,
+        0.000507524979962209,
+        0.0018020380488589685,
+        0.0001598191509786465
+      ],
+      "first_ring_squared_error_fraction": [
+        6.908990869942927e-07,
+        0.8039093155918136,
+        0.0005095737224609773,
+        0.0,
+        0.3538859521789379
+      ],
+      "own_integrated_MW": [
+        0.09161719943289039,
+        0.025679589270803004,
+        0.022076958286481815,
+        0.0017724902596552951,
+        0.14114623724983125
+      ],
+      "reference_integrated_MW": [
+        0.09162434193939015,
+        0.025682988147130107,
+        0.022078382177998908,
+        0.001770297583140535,
+        0.14115600984766027
+      ],
+      "signed_integrated_relative_difference": [
+        -7.795424609413626e-05,
+        -0.00013233959801062234,
+        -6.449256587792718e-05,
+        0.0012385920512132387,
+        -6.923260185365265e-05
+      ]
+    }
+  },
+  "electric": {
+    "complex_E": 0.006815904586597366,
+    "normal": 0.021860742227142984,
+    "rho_component_derivative": 0.02471197709231556,
+    "quadrature_gap": 8.440921572816507e-12,
+    "min_rho": 4.6858997464929744e-15
+  },
+  "build": {
+    "libtoric.a": "eec52e5f0955235204a7442d7c406978066aba88f9bf9504ffad0544010232b8",
+    "t4_gloini.F": "a5bab556c87641a486d1f0afcdb6971f5cb32feafa1b24abcbc6f48f272eed95",
+    "t4_master.F": "aeaf24bdd5a070fd89e116421abd0ef2669efe652d590a418cf3a563a036ede4",
+    "t4_mod_fields.F": "03ba8cd11ac389ff60e427c258c12dc8449e901216344069b19c69bff92f2ca9",
+    "observer.e": "31683912108556936905ca8051339d81b137babaff7adf0a5fb3bfed575e4e3f"
+  },
+  "plasma_port_gap": 9.314965244833876e-06,
+  "code": {
+    "observe_test1_refined_vacuum_species.py": "ae487a90a2491a7853e3522a5c9b4250345b56963bd83e76902e75d199d4dcee",
+    "check_test1_finest_species.py": "684201777bffc16fdb7c779661569d6ef50fe0704f87d13fb1a864b531ef8395",
+    "compare_test1_dyadic_species.py": "bf5af0871139ce640608c2fcdb2b6da9261e58fc07761cb50af246d978923d9a",
+    "replay_test1_gauss_point_species.py": "95b5744b4e743d8a7b8015cf8bf7cd053066eb82eae6bd91524ae656623f576e"
+  }
+}

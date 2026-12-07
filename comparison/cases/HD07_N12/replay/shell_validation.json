@@ -1,0 +1,30 @@
+{
+  "case": "HD07_N12",
+  "field_relative_L2": {
+    "coefficients": 1.9990761407929708e-09,
+    "core_coefficients": 1.1496577316489298e-10,
+    "trace": 1.9923759264427796e-09
+  },
+  "port_relative_error": 5.325341279061035e-10,
+  "reactive_relative_error": 1.2926770764920548e-11,
+  "relative_equation_residual": 2.19056191086993e-12,
+  "condensed_power_gap": 3.875177441306846e-11,
+  "observed_shells": [
+    135
+  ],
+  "channel_relative_L2": {
+    "zero_order": 5.324116509274966e-10,
+    "flr": 3.8770651026687376e-10,
+    "ttmp": 3.6020183350793416e-10,
+    "mixed_electron": 3.656800785284974e-10,
+    "total": 5.205634145798144e-10
+  },
+  "channel_absolute_weighted_L2": {
+    "zero_order": 5.852436467615534e-12,
+    "flr": 2.64807926978482e-13,
+    "ttmp": 3.5449966078081406e-13,
+    "mixed_electron": 6.673385459336899e-13,
+    "total": 5.9068828823519175e-12
+  },
+  "pass": true
+}

@@ -1,0 +1,37 @@
+{
+  "case": "HD07_N12",
+  "cell": 271,
+  "arrays": {
+    "elements/0271.npz": {
+      "probe_bubble": {
+        "reference_only_diagnostic": 1.2795165888557256e-14
+      },
+      "probe_trace": {
+        "reference_only_diagnostic": 5.276526489667565e-15
+      },
+      "schur": {
+        "difference_norm": 0.0,
+        "reference_norm": 9939198785599.357,
+        "relative": 0.0
+      },
+      "lift": {
+        "difference_norm": 6.041844594531585e-10,
+        "reference_norm": 33243.017727079634,
+        "relative": 1.8174777765768004e-14
+      }
+    },
+    "trace_correction/0271.npz": {
+      "after": {
+        "reference_only_diagnostic": 2.3194475290065307e-18
+      },
+      "before": {
+        "reference_only_diagnostic": 7.598500708552021e-15
+      },
+      "delta": {
+        "difference_norm": 2.0295737564403624e-06,
+        "reference_norm": 0.12054749551005627,
+        "relative": 1.683629964980112e-05
+      }
+    }
+  }
+}

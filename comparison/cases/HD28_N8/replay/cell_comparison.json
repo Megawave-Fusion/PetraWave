@@ -1,0 +1,24 @@
+{
+  "case": "HD28_N8",
+  "cell": 164,
+  "arrays": {
+    "elements/0164.npz": {
+      "probe_bubble": {
+        "reference_only_diagnostic": 5.833045919773497e-14
+      },
+      "probe_trace": {
+        "reference_only_diagnostic": 4.5224105476222727e-13
+      },
+      "schur": {
+        "difference_norm": 0.0,
+        "reference_norm": 137493916883.45322,
+        "relative": 0.0
+      },
+      "lift": {
+        "difference_norm": 6.338925868407456e-10,
+        "reference_norm": 1915.0841249014425,
+        "relative": 3.309998650181324e-13
+      }
+    }
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "case": "HD28_N8",
+  "threshold": 0.03,
+  "physical_relative_errors": {
+    "complex_E": 0.0007907258323546409,
+    "physical_radial_derivative": 0.003724007032525833,
+    "antenna_active": 1.743901795402378e-05,
+    "antenna_reactive": 4.798722983098951e-05,
+    "antenna_sheet_field": 0.0006199209665427236,
+    "zero_order_2D": 0.0025013118294079134,
+    "zero_order_integrated": 0.00012318887335049933,
+    "flr_2D": 0.001492355980721815,
+    "flr_integrated": 0.0004264092402956887,
+    "ttmp_2D": 0.0009188342563661073,
+    "ttmp_integrated": 8.63827887519486e-05,
+    "mixed_electron_2D": 0.004876716874483822,
+    "mixed_electron_integrated": 8.830600029807734e-05,
+    "total_2D": 0.001561418076834083,
+    "total_integrated": 3.0126930931517748e-05
+  },
+  "original_free_residual": 2.160147263812743e-14,
+  "source_closure": 2.2741076383114844e-11,
+  "spatial_work_closure": 2.2590818105072685e-11,
+  "original_equations": {
+    "native_free_rows": true,
+    "native_drive_work": true,
+    "native_integrated_work": true
+  },
+  "refinement_steps": {
+    "native_radial_196_to_223": {
+      "E_and_slope": [
+        0.00016429085905562212,
+        0.006733959943932797
+      ],
+      "active": 1.4068262338406967e-06,
+      "power_maps": [
+        0.00023407065821988695,
+        5.508421485382206e-05,
+        3.578458519600172e-05,
+        7.248933584209161e-05,
+        0.00012895805110477073
+      ]
+    },
+    "native_outer_p6_band_18_to_24": {
+      "E_and_slope": [
+        0.0004032786169808466,
+        0.0032103613338806234
+      ],
+      "active": 5.410886981138674e-06,
+      "power_maps": [
+        0.0006212551125506571,
+        0.0001653777699134487,
+        7.909115667595469e-05,
+        0.00018292182798764674,
+        0.000349644485354574
+      ]
+    },
+    "TORIC_radial_2816_to_5632": {
+      "E_and_slope": [
+        3.310917575870344e-05,
+        0.0017906976256045054
+      ],
+      "active": 1.7396497408705496e-05,
+      "power_maps": [
+        0.0006482840813071956,
+        0.00030357009162790684,
+        0.00013845576116141818,
+        0.0008652621815932589,
+        0.0003247860656189977
+      ]
+    }
+  },
+  "physical_pass": true,
+  "stated_refinements_pass": true,
+  "passed": true,
+  "manifests": {
+    "p1229_independent_physical_acceptance_3pct_20261125_v1": "e1212570251ceb175bf8c7018f7008cf95ea712081df4d500b8034f5f3985bf0",
+    "p1238_HD28_N8_native223_outer24_q6_full_disk_v1": "f6dad6b6b101cc4dbec815a89d2629bfb207e813430e89bf866e0817800f1774",
+    "p1238_HD28_N8_native223_outer24_q6_vs5632_v1": "b4f1b21bdd57db2d1a628dc10e6e47a64f3ea14c57f65b36eacacb7573d12881",
+    "p1238_HD28_N8_native223_outer24_q6_spatial_work_v1": "80bee60135fe9dea84833cb7483809abd63c3842c5637e0cd10d9989a84501ca",
+    "p1238_HD28_N8_native223_outer24_q6_spatial_maps_v1": "23d9a7bbac5ea477eb4ec690fe0d4b705005dad9bf6ddd59bd6bcf69a7929a34",
+    "p1238_HD28_N8_native223_outer24_q6_spatial_maps_P5632_v1": "5222ddcea009175f2775ae474a47ee59758422873b98cfb331cf768c57c4609d",
+    "p1238_HD28_N8_native223_outer24_q6_heating_P2816_to_P5632_v1": "4003e0abaf9e0c355bf1487bb4adefeb314ce5cba96bfabad4052dd580981ae4",
+    "p1170_HD28_N8_toric_p2816to5632_v1024_v1": "0e8f12ae0fc4072e532425459dfe145f06a843b73303b7d8c277aa3571350153",
+    "p1239_HD28_N8_native223_outer24_driven_sheet_modes_v1": "098fe8c01df41b3e954532a9b6c0ca9969020f6b6b926958514d2b1e13f5056d",
+    "p1239_HD28_N8_native223_outer24_sheet_vs5632_v1": "601ac4ea7d2244f20f2416764c66b0a71c6c0dd9455bc4bd271565f42b3cb05c",
+    "/mnt/e/PetraM_TORIC_local/hd28_hd07_independent_2p5d/p1177_HD28_N8_toric5632_v1024_archived_channel_work_v2": "8678346a4c976e31da96ec6aaf29410d8cd89d2719ff2b6e9681599b91f9519f",
+    "p1233_HD28_N8_crossed_radial_field_step_v1": "01722130899941756ebd9c1c49fa38b65d657ed050ae453b8be20e6cf24e6efa",
+    "p1233_HD28_N8_crossed_radial_signed_work_step_v1": "cbf46543bdb1dfa08b30ec32283b3c5bd92ae36153bfd6a498145561846e8d1c",
+    "p1238_HD28_N8_native223_outer24_q6_from18_field_step_v1": "05ecfbea64226439fdee1f41fbf19274fe38c6394874198950ee6d80575115da",
+    "p1238_HD28_N8_native223_outer24_q6_from18_work_step_v1": "18597756337d36d038cda24133dce84339c2b5bbc1c8e74758fd0a17c0abffc1"
+  },
+  "code": "e4b34f376d6554b81b8f3de2eb5636385d3b9324cbab4cb31de75995575e50e0",
+  "scope": "Independent fixed-current full disk. 127 retained plasma harmonics, 1024-cell TORIC vacuum reference. Native radial step at outer 18 and outer angular high-order width step at 223 rings. These refinement tests use the stated angular spectrum."
+}

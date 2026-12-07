@@ -1,0 +1,16 @@
+{
+  "field": {
+    "complex_E": 0.006815904586597366,
+    "normal": 0.021860742227142984,
+    "rho_component_derivative": 0.02471197709231556,
+    "quadrature_gap": 8.440921572816507e-12,
+    "min_rho": 4.6858997464929744e-15
+  },
+  "source_kA": 1.0,
+  "parents": {
+    "test1_aug19314_nt128_dyadic24_sheet_in8_out0_edge8_graded_local_edge_width_balanced_20261204_v1": "0c0961d12a43b9a0a912b7912fb30066c8a5a38b76848b8884fa5a0726724096",
+    "test1_aug19314_native_hermite_core_stock_factored_tangent_n1272_ann102_fixedvac528_nt128_vac32_dyadicfirst24_exterior_schur_20261204_v1": "b7b7a20686db4140f34df499a6f574951093d3de16ca07d0043e2239b9aff233"
+  },
+  "script": "29b5b67a918596fde8666f7e7f29204763d211ff06daab4e580b1ca2d299124d",
+  "scope": "Petra-M minus TORIC relative to TORIC, independent drives, plasma volume, no fit or amplitude rescaling."
+}
