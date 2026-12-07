@@ -2,7 +2,6 @@
 import argparse
 import hashlib
 import json
-import shutil
 import subprocess
 import sys
 import tempfile
@@ -36,8 +35,6 @@ def restore(assets, target):
     m = json.loads((assets / "workspace-manifest.json").read_text("utf-8"))
     with tempfile.TemporaryDirectory(dir=target.parent, prefix="petram-restore-") as folder:
         scratch = Path(folder)
-        dest = scratch / "PetraM2.5d"
-        dest.mkdir()
         supplemental = scratch / "supplement.zip"
         combined = hashlib.sha256()
         with supplemental.open("xb") as out:
@@ -60,8 +57,13 @@ def restore(assets, target):
             members = z.namelist()
             if len(hashes) != 596 or len(members) != 595 or set(members) != set(hashes) - {BUNDLE}:
                 raise ValueError("Incomplete workspace or duplicate ZIP entries")
+            # Create the final directory directly. Windows may deny a rename
+            # of a populated tree while a scanner still holds a child handle.
+            target.mkdir(exist_ok=False)
+            marker = target / ".restore-in-progress"
+            marker.write_text("Recovery is incomplete until this marker disappears.\n", encoding="utf-8")
             for member in members:
-                dst = dest / safe_name(member)
+                dst = target / safe_name(member)
                 dst.parent.mkdir(parents=True, exist_ok=True)
                 with z.open(member) as inp, dst.open("xb") as out:
                     copy_checked(inp, out, hashes[member])
@@ -70,8 +72,8 @@ def restore(assets, target):
         if bundle_info["sha256"] != hashes[BUNDLE]:
             raise ValueError("Reproduction bundle differs from original F drive inventory")
         subprocess.run([sys.executable, str(Path(__file__).with_name("restore_bundle.py")),
-                        str(assets), "--output", str(dest / BUNDLE)], check=True)
-        dest.rename(target)
+                        str(assets), "--output", str(target / BUNDLE)], check=True)
+        marker.unlink()
     print(f"Verified all 596 files. Restored to {target}")
 
 if __name__ == "__main__":

@@ -24,7 +24,7 @@ gh release download v2026.12.07 -R Megawave-Fusion/petram-toric-2p5d-benchmarks 
 python assets/restore_workspace.py assets PetraM2.5d
 ```
 
-恢复脚本核验各分卷和原始文件的 SHA-256，再生成完整目录。原始[文件校验清单](workspace-docs/全目录.sha256)列出 595 个文件，清单自身也单独校验。仅在清单中登记路径的历史盘外数据仍须从原介质恢复。
+恢复脚本在新目录中逐项核验各分卷和原始文件的 SHA-256。恢复期间目录中会出现 .restore-in-progress 标记，成功后脚本会移除它。若恢复中断，可在新的空路径重新执行同一命令。原始[文件校验清单](workspace-docs/全目录.sha256)列出 595 个文件，清单自身也单独校验。仅在清单中登记路径的历史盘外数据仍须从原介质恢复。
 
 ## 获取完整运行环境
 
