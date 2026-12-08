@@ -1,4 +1,6 @@
-# 2.5D 求解器
+# PetraWave 2.5D 求解器
+
+在数值环境中执行 `python src/solver/run.py --version` 可查看当前 Git 源码版本。
 
 这里保留离线包的内部目录结构。`run.py`、`rebuild.py`、`observe.py` 和 `validate.py` 分别负责求解、装配、观测和验收。生产矩阵与离线 Python 依赖由 [Release 运行包](../../docs/run.md) 提供。
 

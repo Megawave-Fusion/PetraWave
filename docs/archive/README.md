@@ -4,11 +4,11 @@
 
 本目录保留首次迁移快照的说明和记录。台账中的工作盘路径、历史阶段文件名和校验清单对应当时的目录结构，可在恢复出的工作区中查阅。[封存版运行说明](manual.md) · [封存版验收](acceptance.json)
 
-获取后续更新的台账、实验索引和原驱动，请见[研究方法补件](https://github.com/Megawave-Fusion/petram-toric-2p5d-benchmarks/releases/tag/v2026.12.07-review)。[工作区恢复命令](../run.md#恢复开发工作区的封存版本)
+获取后续更新的台账、实验索引和原驱动，请见[研究方法补件](https://github.com/Megawave-Fusion/PetraWave/releases/tag/v2026.12.07-review)。[工作区恢复命令](../run.md#恢复开发工作区的封存版本)
 
 ## 正式求解驱动
 
-[研究方法补件](https://github.com/Megawave-Fusion/petram-toric-2p5d-benchmarks/releases/tag/v2026.12.07-review)中 `petram-methods.zip` 的 `historical_verified` 子目录保存两个 HD 算例的原驱动，可按 SHA-256 对照当时的求解记录。
+[研究方法补件](https://github.com/Megawave-Fusion/PetraWave/releases/tag/v2026.12.07-review)中 `petram-methods.zip` 的 `historical_verified` 子目录保存两个 HD 算例的原驱动，可按 SHA-256 对照当时的求解记录。
 
 ## 开发快照中的原文件
 

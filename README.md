@@ -1,6 +1,6 @@
-# Petra-M · TORIC 热等离子体对照
+# PetraWave
 
-在相同天线电流下，用两套程序独立求解三个 2.5D 离子回旋加热算例。点算例名可看并排的复电场、功率沉积和差值图。
+PetraWave 是基于 Petra-M 的磁约束等离子体射频波加热代码。首个正式版本 **[v1.0](https://github.com/Megawave-Fusion/PetraWave/releases/tag/v1.0)** 收录热等离子体 2.5D 实现和三个独立端到端算例。在相同天线电流下与 TORIC 比较，点算例名可查看复电场、功率沉积与差值图。
 
 | 算例 | 驱动条件 | 复电场误差 | 总功率密度图误差 |
 |---|---|---:|---:|
@@ -10,4 +10,4 @@
 
 表中为相对于 TORIC 的空间 L² 误差。[比较方法与适用范围](benchmarks/README.md)
 
-[阅读论文 PDF](docs/paper/report.pdf)　·　[独立运行 Petra-M](docs/run.md)　·　[查看热模块源码](src/README.md)　·　[复算误差](tools/README.md)
+[阅读论文 PDF](docs/paper/report.pdf)　·　[独立运行 Petra-M](docs/run.md)　·　[查看热模块源码](src/README.md)　·　[复算误差](tools/README.md)　·　[版本记录](docs/versions.md)

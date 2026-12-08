@@ -9,6 +9,7 @@ from scipy.interpolate import CubicHermiteSpline
 
 ROOT=Path(__file__).resolve().parent
 sys.path.insert(0,str(ROOT/'native'))
+__version__ = '1.0'
 CASES=('HD28_N8','HD07_N12','TEST1')
 
 def arrays(p):
@@ -133,6 +134,7 @@ def test1(data,out):
 
 def main():
     ap=argparse.ArgumentParser(description=__doc__)
+    ap.add_argument('--version', action='version', version=f'PetraWave v{__version__}')
     ap.add_argument('case',choices=CASES)
     ap.add_argument('output',type=Path)
     ap.add_argument('--assembled',type=Path,help='Read native FE blocks regenerated with rebuild.py')
