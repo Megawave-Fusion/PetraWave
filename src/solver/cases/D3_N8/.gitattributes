@@ -1,0 +1,3 @@
+# Preserve upstream Fortran input bytes, including fixed-width field names.
+*.profnt -text -whitespace
+*.inp -text -whitespace

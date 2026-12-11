@@ -8,9 +8,10 @@
 python tools/check_power.py HD28_N8
 python tools/check_power.py HD07_N12
 python tools/check_power.py TEST1
+python tools/check_power.py D3_N8
 ```
 
-每例输出五项，成功时显示 `"matches_sealed_comparison": true`。[指标定义与参考值](../benchmarks/README.md)
+前三例各复算五项。D3-N8 复算氘三次谐波及电子通道的二维误差、径向误差和两侧密度图的绝对体积分。成功时显示 `"matches_sealed_comparison": true`。[指标定义与参考值](../benchmarks/README.md)
 
 ## 复核求解过程
 

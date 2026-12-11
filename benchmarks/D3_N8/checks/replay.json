@@ -1,0 +1,14 @@
+{
+  "case": "D3_N8",
+  "pass_replay": true,
+  "errors": {
+    "state": 0.0,
+    "antenna": 0.0,
+    "antenna_work": 0.0,
+    "D3_W": 0.0,
+    "electron_W": 0.0,
+    "antenna_W": 0.0,
+    "closure_absolute_difference": 0.0
+  },
+  "true_residual": 1.1209440185036595e-12
+}

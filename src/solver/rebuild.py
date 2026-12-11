@@ -6,7 +6,7 @@ from tempfile import TemporaryDirectory
 import numpy as np
 from scipy import sparse
 import mfem.ser as mfem
-from run import ROOT, CASES, arrays
+from run import ROOT, MATRIX_CASES as CASES, arrays
 
 def save(path, **data):
     with path.with_suffix('.writing').open('wb') as stream:np.savez(stream,**data)

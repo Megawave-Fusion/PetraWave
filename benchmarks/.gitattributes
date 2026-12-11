@@ -2,3 +2,5 @@
 */checks/*.json -text
 *.npz binary
 *.png binary
+D3_N8/data/*.csv -text
+D3_N8/checks/offline.json whitespace=cr-at-eol

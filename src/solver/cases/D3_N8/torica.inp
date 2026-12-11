@@ -1,0 +1,100 @@
+&toric_mode
+  toricmode = "toric"
+/
+
+&toricainp
+  isol = 1
+  nvrb = 3
+  nelm = 960
+  ntt = 1024
+  nmod = 31
+  nptvac = -1
+  mxmvac = 11
+  freqcy = 45.7e6
+  nphi = 8
+  antlen = 40.0
+  antlc = 1.0
+  theant = 0.0
+  iflr = 0
+  ibweld = 1
+  ibpol = 0
+  iqtor = 0
+  icoll = 0
+  enhcol = 1.0
+  imdedg = 2
+  iezvac = 1
+  icosig = 0
+  iregax = 0
+  mastch = 3
+  lenwrd = 8
+  use_incore = .true.
+  bscale = 12
+  iout = 0
+  iwdisk = 1
+  idlout = 1
+  ipltht = 0
+  io_ncdf = 1
+  zeff = 1.0
+  scratchpath = './'
+  timing_on = .true.
+/
+
+&equidata
+  igsmhd = 0
+  intchb = 0
+  dist_plafars = 0.0
+  dist_plaant = 8.0
+  dist_plawall(1) = 18.0
+  dist_plawall(2) = 18.0
+  dist_plawall(3) = 18.0
+  dist_plawall(4) = 18.0
+  rtor = 160.0
+  rplasm = 50.0
+  ashift = 0.0
+  aellip = 1.0
+  sellip = 1.0
+  strian = 0.0
+  iudsym = 1
+  azvert = 0.0
+  strigz = 0.0
+  sp_xs1 = 0.0
+  bzero = 2.0
+  aicurr = 530.0
+  ppjte = 2.0
+  ppjti = 1.5
+  idprof = 1
+  nspec = 1
+  mainsp = 1
+  atm(1) = 2.0
+  azi(1) = 1.0
+  denec = 5.0e12
+  tempec = 2.0
+  tempic(1) = 5.0
+  ppnei = 0.0
+  ppnee = 0.0
+  pptei = 0.0
+  pptee = 0.0
+  pptii(1) = 0.0
+  pptie(1) = 0.0
+  dnsepr = 5.0e12
+  tesepr = 0.1
+  tisepr(1) = 0.2
+  so_thickness = 0.0
+  gldn = 3.0
+  glte = 3.0
+  glti(1) = 3.0
+  inputpath = './'
+  profnt_file = 'd3.profnt'
+  equil_file = 'unused_analytic_equilibrium'
+/
+
+&gfreadinp
+  gfile = 'unused_geqdsk'
+  nmhd = 65
+  ntheta = 129
+  i2mex_LAST_NORM_SURFACE_IS = 1.0
+  ic1 = 2
+  inc = -1
+  imom1 = 10
+/
+

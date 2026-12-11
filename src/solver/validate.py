@@ -17,6 +17,31 @@ def main():
     baseline=ROOT/'validation'/args.case
     original=json.loads((baseline/'expected.json').read_text())
     solve=json.loads((args.output/'solve.json').read_text())
+    if args.case=='D3_N8':
+        if solve['case']!=args.case or solve['input_A']!=1000:raise ValueError('Incompatible case or source')
+        for key in ('nelm','nmod','ntt','source_ntt','mxmvac','effective_icosig','effective_ibweld','profile_sha256'):
+            if solve[key]!=original[key]:raise ValueError('D3 input mismatch: '+key)
+        with np.load(baseline/'field.npz') as ref,np.load(args.output/'field.npz') as result:
+            for key in ('m','psi','plasma_edge','sheet'):
+                np.testing.assert_array_equal(ref[key],result[key])
+            errors={}
+            for key in ('state','antenna'):
+                if result[key].shape!=ref[key].shape: raise ValueError(key)
+                errors[key]=relative(result[key],ref[key])
+        errors['antenna_work']=abs(solve['antenna_work_W']/original['antenna_work_W']-1)
+        if args.power:
+            expected=json.loads((baseline/'power.json').read_text())
+            observed=json.loads(args.power.read_text())
+            for key in ('theta_count','radial_points'):
+                if observed[key]!=expected[key]: raise ValueError('D3 observation grid mismatch')
+            for key in ('D3_W','electron_W','antenna_W'):
+                errors[key]=abs(observed[key]/expected[key]-1)
+            errors['closure_absolute_difference']=abs(observed['relative_balance']-expected['relative_balance'])
+        ok=all(v<1e-7 for v in errors.values()) and 0<=solve['free_residual']<1e-9
+        print(json.dumps(dict(case=args.case,pass_replay=ok,errors=errors,
+                              true_residual=solve['free_residual']),indent=2,allow_nan=False))
+        if not ok: raise SystemExit(2)
+        return
     if solve['case']!=args.case or solve['input_A']!=original['input_A']:raise ValueError('Incompatible case or source')
     with np.load(baseline/'field.npz') as ref,np.load(args.output/'electric.npz') as result:
         errors={}

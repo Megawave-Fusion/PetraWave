@@ -1,4 +1,4 @@
-"""Solve one of the three finite-element systems at the prescribed antenna current."""
+"""Solve a PetraWave benchmark at its prescribed antenna current."""
 import argparse
 import json
 from pathlib import Path
@@ -9,8 +9,9 @@ from scipy.interpolate import CubicHermiteSpline
 
 ROOT=Path(__file__).resolve().parent
 sys.path.insert(0,str(ROOT/'native'))
-__version__ = '1.0'
-CASES=('HD28_N8','HD07_N12','TEST1')
+__version__ = '1.1'
+MATRIX_CASES=('HD28_N8','HD07_N12','TEST1')
+CASES=(*MATRIX_CASES,'D3_N8')
 
 def arrays(p):
     with np.load(p,allow_pickle=False) as data:
@@ -142,6 +143,13 @@ def main():
     out=args.output.resolve()
     out.mkdir(parents=True,exist_ok=True)
     if any(out.iterdir()):ap.error('Choose an empty output directory.')
+    if args.case=='D3_N8':
+        if args.assembled: ap.error('D3_N8 assembles its operator directly from the case inputs.')
+        from d3.solve_d3_disk import run_case
+        result=run_case(ROOT/'cases'/args.case/'d3.profnt',out)
+        print(json.dumps(result,indent=2,allow_nan=False))
+        if not result['free_residual'] < 1e-9: raise ArithmeticError(result)
+        return
     data=args.assembled or ROOT/'cases'/args.case
     result=test1(data,out) if args.case=='TEST1' else hd(args.case,data,out)
     numeric=list(v for v in result.values() if isinstance(v,(float,int)))

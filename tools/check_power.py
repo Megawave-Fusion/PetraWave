@@ -17,11 +17,44 @@ def channel_metrics(petram, toric, volume):
     rel=np.sqrt(np.sum(weights*(petram-toric)**2,axis=(0,1))/ref2)
     return rel,np.sum(weights*petram,axis=(0,1)),np.sum(weights*toric,axis=(0,1))
 
+def check_d3(folder):
+    summary=json.loads((folder/"checks"/"summary.json").read_text("utf-8"))
+    audit=json.loads((folder/"checks"/"audit.json").read_text("utf-8"))
+    measured={}
+    with np.load(folder/"data"/"power.npz",allow_pickle=False) as z:
+        volume=z["volume_m3"]
+        if not np.isfinite(volume).all() or np.any(volume<0) or np.any(volume[:,1:-1]<=0):
+            raise ValueError("Invalid D3 toroidal quadrature")
+        w=volume[:,1:-1]
+        major_radius=z["R_m"][:,1:-1]
+        for channel in ("D3","electron"):
+            a=z[channel+"_native_W_m3"]
+            b=z[channel+"_toric_W_m3"]
+            if a.shape!=volume.shape or b.shape!=volume.shape: raise ValueError("D3 grid mismatch")
+            x,y=a[:,1:-1],b[:,1:-1]
+            err=np.sqrt(np.sum(w*(x-y)**2)/np.sum(w*y**2))
+            shell=w.sum(axis=0)
+            xa=np.sum(major_radius*x,axis=0)/major_radius.sum(axis=0)
+            ya=np.sum(major_radius*y,axis=0)/major_radius.sum(axis=0)
+            radial=np.sqrt(np.sum(shell*(xa-ya)**2)/np.sum(shell*ya**2))
+            np.testing.assert_allclose([err,radial],[summary[channel+"_density_L2"],
+                                       summary[channel+"_radial_L2"]],rtol=1e-10)
+            powers=[float(np.sum(volume*density)) for density in (a,b)]
+            np.testing.assert_allclose(powers,[audit["nominal_map_integrals_W"][channel+"_"+code]
+                                               for code in ("native","toric")],rtol=1e-12)
+            measured[channel]=dict(spatial_relative_L2=err,radial_relative_L2=radial,
+                                   petram_map_integral_W=powers[0],toric_map_integral_W=powers[1])
+    print(json.dumps(dict(case="D3_N8",input_A=1000,channels=measured,
+                          matches_sealed_comparison=True),indent=2,allow_nan=False))
+
 def main():
     p=argparse.ArgumentParser(description=__doc__)
-    p.add_argument("case",choices=("HD28_N8","HD07_N12","TEST1"))
+    p.add_argument("case",choices=("HD28_N8","HD07_N12","TEST1","D3_N8"))
     args=p.parse_args()
     folder=Path(__file__).resolve().parents[1]/"benchmarks"/args.case
+    if args.case=="D3_N8":
+        check_d3(folder)
+        return
     test=args.case=="TEST1"
     doc=json.loads((folder/"checks"/"power.json").read_text("utf-8"))
     with np.load(folder/"data"/"power.npz",allow_pickle=False) as z:

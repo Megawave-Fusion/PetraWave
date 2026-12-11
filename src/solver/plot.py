@@ -16,6 +16,10 @@ def main():
     case,d=args.case,args.output
     doc=json.loads((d/'solve.json').read_text())
     if doc['case']!=case:raise ValueError('Case mismatch')
+    if case=='D3_N8':
+        from d3.observe_d3 import plot_case
+        plot_case(d,args.samples)
+        return
     z=arrays(d/'electric.npz')
     data=ROOT/'cases'/case
     obs=arrays(data/'observation_grid.npz')

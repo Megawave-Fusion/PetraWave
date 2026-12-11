@@ -1,8 +1,33 @@
 # 下载与恢复
 
+## D3-N8
+
+使用 Linux 或 WSL2、Python 3.12 和[仓库记录的 NumPy、SciPy、Matplotlib 版本](../src/solver/requirements.txt)。D3-N8 可直接从仓库中的剖面求场，独立运行无需安装 TORIC 或 MFEM。以下命令从仓库根目录执行。仅复算 D3-N8 时，也可从 v1.1 下载独立运行包，解压后在同名目录执行相同命令。
+
+```bash
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+python src/solver/run.py D3_N8 ../result-D3
+python src/solver/observe.py D3_N8 ../result-D3
+python src/solver/validate.py D3_N8 ../result-D3 --power ../result-D3/heating/power.json
+python src/solver/plot.py D3_N8 ../result-D3 --samples
+```
+
+默认装配和求解的径向单元数为 1,920，等离子体和真空分别取 31 和 11 个极向模。`field.npz` 保存复数自由度，`heating/profiles.csv` 给出两种吸收通道的磁面平均剖面，`heating/power.json` 给出本方网格积分。`validate.py` 检验本方复跑一致性，`python tools/check_power.py D3_N8` 独立复算与 TORIC 的空间误差。[算例页](../benchmarks/D3_N8) · [复现附件](https://github.com/Megawave-Fusion/PetraWave/releases/tag/v1.1)
+
+## 下载 D3-N8 离线附件
+
+```bash
+gh release download v1.1 -R Megawave-Fusion/PetraWave -D assets -p 'd3-n8-*.zip' -p SHA256SUMS
+(cd assets && sha256sum -c SHA256SUMS)
+unzip -q assets/d3-n8-solver.zip
+unzip -q assets/d3-n8-reference.zip
+```
+
+独立求解的环境、物理输入和命令见解压后的 `PetraWave-D3/README.md`。程序包自带 CPython 3.12 的 Linux x86_64 依赖。另一个目录 `D3-reference/` 包含 TORIC 数值输出、共同观测格和谱宽审计，供跨代码复核使用。
+
 ## 运行三算例
 
-正式运行包包括物理输入、已装配的 Petra-M 算子、观测网格、Linux x86_64 / Python 3.12 离线依赖和验收参考。下载需要能读取组织私有仓库的 GitHub 账号。以下命令在 Linux 或 WSL2 使用，整包压缩约 19.24 GiB，解压约 20.5 GiB，运行输出需另留空间。
+前三例的运行包包括物理输入、已装配的 Petra-M 算子、观测网格、Linux x86_64 / Python 3.12 离线依赖和验收参考。以下命令在 Linux 或 WSL2 使用，整包压缩约 19.24 GiB，解压约 20.5 GiB，运行输出需另留空间。
 
 ```bash
 gh release download v2026.12.04 -R Megawave-Fusion/PetraWave -D assets

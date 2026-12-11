@@ -2,7 +2,7 @@
 
 | 目录 | 用途 |
 |---|---|
-| [solver](solver) | 三算例实际使用的 2.5D 求解代码、物理输入和校验参考。完整运行包另含生产矩阵和离线依赖。 |
+| [solver](solver) | 四个算例的 2.5D 求解入口、物理输入和校验参考。D3-N8 采用[高谐波热响应](solver/d3/petram_d3_response.py)和[圆截面弱式装配](solver/d3/solve_d3_disk.py)。 |
 | [rf](rf) | 射频物理模块的开发源码，含轴对称、二维和三维接口及测试。 |
 | [framework](framework) | 本项目保存的 Petra-M 有限元框架源码。 |
 

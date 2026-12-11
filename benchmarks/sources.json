@@ -110,5 +110,37 @@
   "benchmarks/TEST1/checks/deuterium.json": {
     "source": "benchmarks/hd28_hd07_independent_2p5d/results/test1_aug19314_refined_vacuum_fixed_current_species_20261204_v1_D2_check/audit.json",
     "sha256": "3aa6f47c5522407d3d969ad0916a4d8ef1ca30103389e303243aa8dbb186de08"
+  },
+  "benchmarks/D3_N8/checks/summary.json": {
+    "source": "results/independent_1920_vs_toric_960/metrics.json",
+    "sha256": "008ad04f011969fbedeb2390f90bdd011973dcd12d8763f49fea58670b70d934"
+  },
+  "benchmarks/D3_N8/checks/audit.json": {
+    "source": "results/end_to_end_20261211/audit.json",
+    "sha256": "7941af84a6cb2382bceda12289c9323e8ad05cf52f60fcfe6a60dee56f59b332"
+  },
+  "benchmarks/D3_N8/checks/replay.json": {
+    "source": "v1.1 independent rerun of src/solver/validate.py with heating/power.json",
+    "sha256": "663243d0140225fd67702200cc0a5db96f125552bb8e10ef4130056c6a19bb64"
+  },
+  "benchmarks/D3_N8/checks/offline.json": {
+    "source": "v1.1 offline release ZIP test in a clean CPython 3.12 environment; solver and cross-code audit replay",
+    "sha256": "55d1a92946b2bef47cb5dfd32cfe48a80117418845937c3522a25410e2405ef3"
+  },
+  "benchmarks/D3_N8/data/radial.csv": {
+    "source": "results/independent_1920_vs_toric_960/radial.csv",
+    "sha256": "8eb6255a778ebb0ce2cc9319302139402c88cc75512ee98080cdb511f5e4ee92"
+  },
+  "benchmarks/D3_N8/figures/field-power.png": {
+    "source": "results/independent_1920_vs_toric_960/driven.png",
+    "sha256": "61af6789e57f288030a2ca034ba919c619a2f7da29281be2b61c951fb78060cc"
+  },
+  "benchmarks/D3_N8/figures/vacuum.png": {
+    "source": "results/vacuum_nominal/vacuum.png",
+    "sha256": "74599b0fe5141c8fc7eb1b5a4722f7cd3a6dbf8f3609f4a23bc0bcbda523345a"
+  },
+  "benchmarks/D3_N8/data/power.npz": {
+    "source": "results/independent_1920_vs_toric_960/observations.npz (R_m, volume_m3, D3 and electron densities)",
+    "sha256": "3c12cf9a776e7c2ce805f5ad352a350f1e03b653f64d84357827b66a58540585"
   }
 }

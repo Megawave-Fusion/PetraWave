@@ -68,6 +68,12 @@ def main():
     args=p.parse_args()
     import json
     if json.loads((args.output/'solve.json').read_text())['case']!=args.case:p.error('Field belongs to a different case')
+    if args.case=='D3_N8':
+        if args.shell is not None or args.jobs!=1:
+            p.error('D3_N8 evaluates all native surfaces in one process.')
+        from d3.observe_d3 import native_audit
+        native_audit(args.output,args.output/'heating',256)
+        return
     with np.load(ROOT/'cases'/args.case/'observation_grid.npz') as g:
         n=len(g['edges'])-1
         s=sorted(set(args.shell)) if args.shell else list(range(n))

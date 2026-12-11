@@ -1,0 +1,12 @@
+{
+  "free_residual": 1.1209440185036595e-12,
+  "antenna_work_W": 96.95956029513081,
+  "nmod": 31,
+  "ntt": 256,
+  "source_ntt": 1024,
+  "nelm": 1920,
+  "profile_sha256": "b776388f8ce1834d537a902c6f1a6fb3009a1a8b469fab99bfcff1e4a354cf31",
+  "effective_icosig": 2,
+  "effective_ibweld": 0,
+  "mxmvac": 11
+}
